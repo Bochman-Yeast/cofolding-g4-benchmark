@@ -1,0 +1,1006 @@
+Sequence,Topology,Comments,tetrads,locus_id,pdb_present
+GGTTGGTGTGGTTGG,1,148D,2,cd0000,True
+TTGGGGTTGGGGTTGGGGTTGGGG,2,186D,4,cd0001,True
+GGAGGAGGAGGAGGAGGAGGAGGA,0,1OZ8,2,cd0002,True
+TGAGGGTGGGTAGGGTGGGTAA,0,1XAV,3,cd0003,True
+GGGCGCGGGAGGAATTGGGCGGG,2,2F8U,3,cd0004,True
+TTGGGTTAGGGTTAGGGTTAGGGA,2,2GKU,3,cd0005,True
+AAAGGGTTAGGGTTAGGGTTAGGGAA,2,2HY9,3,cd0006,True
+TTAGGGTTAGGGTTAGGGTTAGGGTT,2,2JPZ,3,cd0007,True
+TAGGGTTAGGGTTAGGGTTAGGGTT,2,2JSL,3,cd0008,True
+TAGGGTTAGGGTTAGGGTTAGGG,2,2JSM,3,cd0009,True
+GGGTTAGGTTAGGGTTAGGGT,1,2KF7,2,cd0010,True
+GGGTTAGGGTTAGGGTTAGGGT,2,2KF8,3,cd0011,True
+AGGGCTAGGGCTAGGGCTAGGG,1,2KM3,3,cd0012,True
+GGGTGGGGAAGGGGTGGGT,2,2KPR,3,cd0013,True
+CGGGCGGGCACGAGGGAGGGT,0,2KQG,3,cd0014,True
+CGGGCGGGCGCGAGGGAGGGT,0,2KQH,3,cd0015,True
+CGGGCGGGCGCTAGGGAGGGT,0,2KYP,3,cd0016,True
+GGGGCGGGGCGGGGCGGGGT,0,2L88,4,cd0017,True
+TAGGGAGGGTAGGGAGGGT,0,2LBY,3,cd0018,True
+TAGGGCGGGAGGGAGGGAA,0,2LEE,3,cd0019,True
+TTGGGTGGGTGGGTGGGT,0,2LK7,3,cd0020,True
+GGGATGGGACACAGGGGACGGG,2,2LOD,3,cd0021,True
+AAGGGTGGGTGTAAGTGTGGGTGGGT,0,2LPW,3,cd0022,True
+TAGGGTGGGTTGGGTGGGGAAT,0,2LXQ,3,cd0023,True
+CGGGGCGGGCCTTGGGCGGGGT,0,2M27,3,cd0024,True
+TTGTGGTGGGTGGGTGGGT,0,2M4P,2,cd0025,True
+GGTTGGCGCGAAGCATTCGCGGGTTGG,1,2M8Z,2,cd0026,True
+GCGCGAAGCATTCGCGGGGAGGTGGGGAAGGG,0,2M90,2,cd0027,True
+GGGAAGGGCGCGAAGCATTCGCGAGGTAGG,1,2M91,2,cd0028,True
+AGGGTGGGTGCTGGGGCGCGAAGCATTCGCGAGG,0,2M92,2,cd0029,True
+TTGGGTGGGCGCGAAGCATTCGCGGGGTGGGT,0,2M93,2,cd0030,True
+TTGGGGGGGGGGGGGGGT,0,2MB2,3,cd0031,True
+TGAGGGTGGTGAGGGTGGGGAAGG,0,2MGN,2,cd0032,True
+TGGTGGTGGTGGTTGTGGTGGTGGTGTT,0,2MS9,2,cd0033,True
+TGGTGGTGGTTGTTGTGGTGGTGGTGGT,0,2N3M,2,cd0034,True
+CTGGGCGGGACTGGGGAGTGGT,0,2N4Y,2,cd0035,True
+TTGTGTGGGTGGGTGGGT,0,2N60,2,cd0036,True
+AGGGAGGGCGCTGGGAGGAGGG,0,2O3M,3,cd0037,True
+TAGGGTTAGGGTTAGGGTTAGG,1,5LQG,2,cd0038,True
+CAGGGTTAAGGGTATAACTTTAGGGGTTAGGGTT,2,5MTA,3,cd0039,True
+GGGTAGGGCAGGGGACACAGGGT,2,5O4D,3,cd0040,True
+GGGTTAGGGTTAGGGTTTGGG,1,5YEY,3,cd0041,True
+GGGTACCCGGGTGAGGTGCGGGGT,2,5ZEV,2,cd0042,True
+TGGGGTCCGAGGCGGGGCTTGGG,2,6AC7,2,cd0043,True
+GGCGAGGAGGGGCGTGGCCGGC,1,6GH0,2,cd0044,True
+GGGAGGCGTGGCCTGGGCGGGACTGGGG,2,6H1K,3,cd0045,True
+TGGTTGTGGTTTGGTGTTGGTGGT,1,6JCD,2,cd0046,True
+TTGGTGGGTGGGTGGGT,0,6K3Y,2,cd0047,True
+TGGTGGTGGTGGTTGTGGTGGTGGTTGT,0,6KVB,2,cd0048,True
+GGGTCACCGGGCAGTGGGCGGG,2,6L8M,3,cd0049,True
+GGGCCACCGGGCAGTGGGCGGG,2,6L92,3,cd0050,True
+TTGGGGAGGGTTTTAAGGGTGGGGAAT,0,6NEB,3,cd0051,True
+AGGGCGGTTTGGGAAGAGGGAAGAGGGGGAGG,0,6SUU,3,cd0052,True
+AGGGCGGTGTGGGAAGAGGGAAGATGGGGAGG,0,6T2G,3,cd0053,True
+AGGGCGGTGTGGGAATAGGGAA,0,6T51,2,cd0054,True
+AGGGAGGGCGGCGGGACA,0,6V0L,2,cd0055,True
+GGGTGGGAAGGGTGGGA,0,6YY4,3,cd0056,True
+TGAGGGTGGGTAGGGTGGGCTAGTCATTTTGACTAG,0,6ZL2,3,cd0057,True
+GATCAGTTTTACTGATCGGGTGGGTAGGGTGGGTA,0,6ZL9,3,cd0058,True
+TGGGAGGGAGCGGGAGTGGG,0,6ZRM,3,cd0059,True
+GATCAGTTTTACTGATCGGGTGGTGGGTGGGGAAGG,0,6ZTE,2,cd0060,True
+GGTCTGAGGGAGAGGGGCTGGGT,2,7ATZ,2,cd0061,True
+TTGGATCTGAGAATCAGATGTGGGTGGGTGGGT,0,7CLS,2,cd0062,True
+GCGGGAGGGCGCGCCAGCGGGGTCGGG,2,7CV3,3,cd0063,True
+GGGAGGGCGCGCCAGCGGGGTCGGGC,1,7CV4,3,cd0064,True
+GGTGTGTGTGTGTGTGTGGTGGTGGTG,0,7D5F,2,cd0065,True
+GGGTGGGTTGGGAGGG,0,7E5P,3,cd0066,True
+TGAGGGTGGGTAGGGTGGGGAA,0,7KBV,3,cd0067,True
+AAGGGAGGGCGGCGGGACA,0,7MSV,2,cd0068,True
+GAGGGTGGGTGGGACGCGCAGCGTGTAA,2,7O1H,2,cd0069,True
+TTTTGGGGTTTTGGGGTTTTGGGGTTTTGGGG,2,"Abu-Ghazalah, R. M., & Macgregor, R. B., Jr (2009). Structural polymorphism of the four-repeat Oxytricha nova telomeric DNA sequences. Biophysical chemistry, 141(2-3), 180â€“185. https://doi.org/10.1016/j.bpc.2009.01.013",4,cd0070,False
+TTTTTTTGGGGTTTTTTTGGGGTTTTTTTGGGGTTTTTTTGGGG,0,"Abu-Ghazalah, R. M., & Macgregor, R. B., Jr (2009). Structural polymorphism of the four-repeat Oxytricha nova telomeric DNA sequences. Biophysical chemistry, 141(2-3), 180â€“185. https://doi.org/10.1016/j.bpc.2009.01.013",4,cd0071,False
+TTTGGGGTTTGGGGTTTGGGGTTTGGGG,2,"Abu-Ghazalah, R. M., & Macgregor, R. B., Jr (2009). Structural polymorphism of the four-repeat Oxytricha nova telomeric DNA sequences. Biophysical chemistry, 141(2-3), 180â€“185. https://doi.org/10.1016/j.bpc.2009.01.013",4,cd0072,False
+TTTTGGGGGTTTTGGGGGTTTTGGGGGGTTTTGGGGG,0,"Abu-Ghazalah, R. M., & Macgregor, R. B., Jr (2009). Structural polymorphism of the four-repeat Oxytricha nova telomeric DNA sequences. Biophysical chemistry, 141(2-3), 180â€“185. https://doi.org/10.1016/j.bpc.2009.01.013",5,cd0073,False
+TTTTGGGTTTTGGGTTTTGGGTTTTGGG,1,"Abu-Ghazalah, R. M., & Macgregor, R. B., Jr (2009). Structural polymorphism of the four-repeat Oxytricha nova telomeric DNA sequences. Biophysical chemistry, 141(2-3), 180â€“185. https://doi.org/10.1016/j.bpc.2009.01.013",3,cd0074,False
+AGGGAGGGGCGCTGGGAGGAGGG,0,"Alexander, A., Pillai, A. S., Nallamuthu, A., Pal, H., Enoch, I. V., & Sayed, M. (2022). G-Quadruplex selectivity and cytotoxicity of a guanidine-encapsulated porphyrin-cyclodextrin conjugate. International Journal of Biological Macromolecules, 218, 839-855.",3,cd0075,False
+GGTTAAGGCCAGGGGGA,2,"Amrane, S., Jaubert, C., Bedrat, A., Rundstadler, T., Recordon-Pinson, P., Aknin, C., ... & Andreola, M. L. (2022). Deciphering RNA G-quadruplex function during the early steps of HIV-1 infection. Nucleic Acids Research, 50(21), 12328-12343.",2,cd0076,False
+GGGCGGGACTGGGGAGTGGC,0,"Amrane, S., Jaubert, C., Bedrat, A., Rundstadler, T., Recordon-Pinson, P., Aknin, C., ... & Andreola, M. L. (2022). Deciphering RNA G-quadruplex function during the early steps of HIV-1 infection. Nucleic Acids Research, 50(21), 12328-12343.",2,cd0077,False
+AAGGGGGGATTGGGGGGTACAGTGCAGGGGAA,0,"Amrane, S., Jaubert, C., Bedrat, A., Rundstadler, T., Recordon-Pinson, P., Aknin, C., ... & Andreola, M. L. (2022). Deciphering RNA G-quadruplex function during the early steps of HIV-1 infection. Nucleic Acids Research, 50(21), 12328-12343.",2,cd0078,False
+GGGAGGCGTGGCCTGGGCGGGACTGGGGAGTGG,2,"Amrane, S., Jaubert, C., Bedrat, A., Rundstadler, T., Recordon-Pinson, P., Aknin, C., ... & Andreola, M. L. (2022). Deciphering RNA G-quadruplex function during the early steps of HIV-1 infection. Nucleic Acids Research, 50(21), 12328-12343.",3,cd0079,False
+AGGGAGGCGTGGCCTGGGCGGG,2,"Amrane, S., Jaubert, C., Bedrat, A., Rundstadler, T., Recordon-Pinson, P., Aknin, C., ... & Andreola, M. L. (2022). Deciphering RNA G-quadruplex function during the early steps of HIV-1 infection. Nucleic Acids Research, 50(21), 12328-12343.",2,cd0080,False
+GGTGGTGGTGGTTGTGGTGGTGGTGG,0,"Aydin, F., BaÄŸda, E., BaÄŸda, E., & DurmuÅŸ, M. (2023). Interaction of Water Soluble Phthalocyanine Compounds with Parallel and Hybrid G-Quadruplex DNA Molecules. Polyhedron, 116413.",2,cd0081,False
+GGGGTTAGGGGTTAGGGGTTAGGGGTTAGGGGTTAGGGGTTAGGGGTTAGGGG,1,"Bauer, L., TluÄkovÃ¡, K., TÃ³hovÃ¡, P., & ViglaskÃ½, V. (2011). G-quadruplex motifs arranged in tandem occurring in telomeric repeats and the insulin-linked polymorphic region. Biochemistry, 50(35), 7484â€“7492. https://doi.org/10.1021/bi2003235",4,cd0082,False
+GGGTTAGGGTTAGGGTTAGGGTTAGGGGTTAGGGGTTAGGGGTTAGGGG,1,"Bauer, L., TluÄkovÃ¡, K., TÃ³hovÃ¡, P., & ViglaskÃ½, V. (2011). G-quadruplex motifs arranged in tandem occurring in telomeric repeats and the insulin-linked polymorphic region. Biochemistry, 50(35), 7484â€“7492. https://doi.org/10.1021/bi2003235",4,cd0083,False
+ACAGGGGTGTGGGGACAGGGGTGTGGGG,1,"Bauer, L., TluÄkovÃ¡, K., TÃ³hovÃ¡, P., & ViglaskÃ½, V. (2011). G-quadruplex motifs arranged in tandem occurring in telomeric repeats and the insulin-linked polymorphic region. Biochemistry, 50(35), 7484â€“7492. https://doi.org/10.1021/bi2003235",4,cd0084,False
+CAGGGGTGTGGGGACAGGGGTGTGGGGACAGGGGTGTGGGGACAGGGGTGTGGGG,2,"Bauer, L., TluÄkovÃ¡, K., TÃ³hovÃ¡, P., & ViglaskÃ½, V. (2011). G-quadruplex motifs arranged in tandem occurring in telomeric repeats and the insulin-linked polymorphic region. Biochemistry, 50(35), 7484â€“7492. https://doi.org/10.1021/bi2003235",4,cd0085,False
+GGGGAGGCTTTTTGGAGG,0,"Bay, D. H., Busch, A., Lisdat, F., Iida, K., Ikebukuro, K., Nagasawa, K., ... & Yoshida, W. (2017). Identification of G-quadruplex structures that possess transcriptional regulating functions in the Dele and Cdc6 CpG islands. BMC Molecular Biology, 18, 1-8.",2,cd0086,False
+GGGGAGGCTGGGTGGAGG,0,"Bay, D. H., Busch, A., Lisdat, F., Iida, K., Ikebukuro, K., Nagasawa, K., ... & Yoshida, W. (2017). Identification of G-quadruplex structures that possess transcriptional regulating functions in the Dele and Cdc6 CpG islands. BMC Molecular Biology, 18, 1-8.",2,cd0087,False
+AATGGGTGTGTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0088,False
+AATGTGTGGGTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0089,False
+AATTGGTGGGTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0090,False
+AATGGTTGGGTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0091,False
+AATGGGTGGGTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",3,cd0092,False
+AATTGGTTTGGGTTTGGGTTTGGGTAA,1,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0093,False
+AATGGGTTTGGGTTTGGGTTTGGTTAA,1,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0094,False
+AATGGTTTTGGGTTTGGGTTTGGGTAA,1,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0095,False
+AATGGGTGGTTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0096,False
+AATGGGTGGGTTGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0097,False
+AATGGGTTTGGGTTTGGTTTTGGGTAA,1,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0098,False
+AATGGGTTTGGGTTTTGGTTTGGGTAA,1,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0099,False
+AATGGGTTGGTGGGTGGGTAA,0,"BednÃ¡Å™ovÃ¡, K., VorlÃ­ÄkovÃ¡, M., & RenÄiuk, D. (2020). Diversity of Parallel Guanine Quadruplexes Induced by Guanine Substitutions. International Journal of Molecular Sciences, 21(17), 6123.",2,cd0100,False
+AGGCAGGACAGGGATAGCAAGGGA,0,"Benabou, S., Mazzini, S., AviÃ±Ã³, A., Eritja, R., & Gargallo, R. (2019). A pH-dependent bolt involving cytosine bases located in the lateral loops of antiparallel G-quadruplex structures within the SMARCA4 gene promotor. Scientific Reports, 9(1), 15807.",2,cd0101,False
+GGGCTCTAGAGGGGGTAGAGGGGGTGCTATAGGGTAAATACGGG,0,"Benabou, S., Mazzini, S., AviÃ±Ã³, A., Eritja, R., & Gargallo, R. (2019). A pH-dependent bolt involving cytosine bases located in the lateral loops of antiparallel G-quadruplex structures within the SMARCA4 gene promotor. Scientific Reports, 9(1), 15807.",3,cd0102,False
+AAGGGCGAGGCAGGACAGGGA,1,"Benabou, S., Mazzini, S., AviÃ±Ã³, A., Eritja, R., & Gargallo, R. (2019). A pH-dependent bolt involving cytosine bases located in the lateral loops of antiparallel G-quadruplex structures within the SMARCA4 gene promotor. Scientific Reports, 9(1), 15807.",2,cd0103,False
+GGGTTAGGGTTAGGGTGGG,2,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0104,False
+GGGTTAGGGTGGGTTAGGG,2,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0105,False
+GGGTGGGTTAGGGTTAGGG,2,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0106,False
+GGGTGGGTTAGGGTGGG,0,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0107,False
+GGGTTAGGGTGGGTGGG,0,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0108,False
+GGGTGGGTGGGTGGG,0,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0109,False
+GGGTGGGTGGGTTAGGG,0,"Beniaminov, A., Shchyolkina, A., & Kaluzhny, D. (2019). Conformational features of intramolecular G4-DNA constrained by single-nucleotide loops. Biochimie, 160, 122-128.",3,cd0110,False
+AGGAGTGGGAGGCTTCGGTCCAGGG,2,"Biswas, B., Kandpal, M., & Vivekanandan, P. (2017). A G-quadruplex motif in an envelope gene promoter regulates transcription and virion secretion in HBV genotype B.Â Nucleic acids research,Â 45(19), 11268-11280.",2,cd0111,False
+AGGAGCGGGAGCATTCGGGCCAGGG,2,"Biswas, B., Kandpal, M., & Vivekanandan, P. (2017). A G-quadruplex motif in an envelope gene promoter regulates transcription and virion secretion in HBV genotype B.Â Nucleic acids research,Â 45(19), 11268-11280.",2,cd0112,False
+AGGAGTGGGAGCATTCGGGCCAGGG,1,"Biswas, B., Kandpal, M., & Vivekanandan, P. (2017). A G-quadruplex motif in an envelope gene promoter regulates transcription and virion secretion in HBV genotype B.Â Nucleic acids research,Â 45(19), 11268-11280.",2,cd0113,False
+GGGAGTGGGAGCATTCGGGCCAGGG,2,"Biswas, B., Kandpal, M., & Vivekanandan, P. (2017). A G-quadruplex motif in an envelope gene promoter regulates transcription and virion secretion in HBV genotype B.Â Nucleic acids research,Â 45(19), 11268-11280.",3,cd0114,False
+GAGGGGGCGGGCCGGGGCGGGGCC,0,"Brown, R. V., Gaerig, V. C., Simmons, T., & Brooks, T. A. (2013). Helping Eve overcome ADAM: G-quadruplexes in the ADAM-15 promoter as new molecular targets for breast cancer therapeutics. Molecules, 18(12), 15019-15034.",3,cd0115,False
+CCGGGTGGGAGGGGGCGGGCC,0,"Brown, R. V., Gaerig, V. C., Simmons, T., & Brooks, T. A. (2013). Helping Eve overcome ADAM: G-quadruplexes in the ADAM-15 promoter as new molecular targets for breast cancer therapeutics. Molecules, 18(12), 15019-15034.",3,cd0116,False
+GGCTTGGGGCCGGGTGGGAGGGGGCGGGCCGGGGCGGGGCC,0,"Brown, R. V., Gaerig, V. C., Simmons, T., & Brooks, T. A. (2013). Helping Eve overcome ADAM: G-quadruplexes in the ADAM-15 promoter as new molecular targets for breast cancer therapeutics. Molecules, 18(12), 15019-15034.",4,cd0117,False
+TTGGGGCCGGGTGGGAGGGGGCGGGCCGGGGCGGGGCC,0,"Brown, R. V., Gaerig, V. C., Simmons, T., & Brooks, T. A. (2013). Helping Eve overcome ADAM: G-quadruplexes in the ADAM-15 promoter as new molecular targets for breast cancer therapeutics. Molecules, 18(12), 15019-15034.",4,cd0118,False
+GTGGGAGGGGGCGGGCCGGGGCG,2,"Brown, R. V., Gaerig, V. C., Simmons, T., & Brooks, T. A. (2013). Helping Eve overcome ADAM: G-quadruplexes in the ADAM-15 promoter as new molecular targets for breast cancer therapeutics. Molecules, 18(12), 15019-15034.",3,cd0119,False
+TTGGGGCCGGGTGGGAGGGGGCG,0,"Brown, R. V., Gaerig, V. C., Simmons, T., & Brooks, T. A. (2013). Helping Eve overcome ADAM: G-quadruplexes in the ADAM-15 promoter as new molecular targets for breast cancer therapeutics. Molecules, 18(12), 15019-15034.",3,cd0120,False
+GGGAGACGTGGTCTGGGCGGGACTGGGG,2,"Butovskaya, E., Heddi, B., Bakalar, B., Richter, S. N., & Phan, A. T. (2018). Major G-quadruplex form of HIV-1 LTR reveals a (3+ 1) folding topology containing a stem-loop. Journal of the American Chemical Society, 140(42), 13654-13662.",3,cd0121,False
+GGGAGGCGTAGCCTGGGCGGGACTGGGG,2,"Butovskaya, E., Heddi, B., Bakalar, B., Richter, S. N., & Phan, A. T. (2018). Major G-quadruplex form of HIV-1 LTR reveals a (3+ 1) folding topology containing a stem-loop. Journal of the American Chemical Society, 140(42), 13654-13662.",3,cd0122,False
+GGGAGGCGTGGCCGGGCGGGACTGGGG,2,"Butovskaya, E., Heddi, B., Bakalar, B., Richter, S. N., & Phan, A. T. (2018). Major G-quadruplex form of HIV-1 LTR reveals a (3+ 1) folding topology containing a stem-loop. Journal of the American Chemical Society, 140(42), 13654-13662.",3,cd0123,False
+GGAGGCGTGGCCTGGGCGGGACTGGGG,2,"Butovskaya, E., Heddi, B., Bakalar, B., Richter, S. N., & Phan, A. T. (2018). Major G-quadruplex form of HIV-1 LTR reveals a (3+ 1) folding topology containing a stem-loop. Journal of the American Chemical Society, 140(42), 13654-13662.",2,cd0124,False
+GGGCTAGGGCTAGGGCTAGGG,1,"Cao, H. W., Lang, X. X., Chen, Y. S., Chen, H. W., Li, J. Z., Yu, X. F., ... & Wang, M. Q. (2023). Modulation of G4 DNA sensing behavior by triphenylamine-imidazole based DD-Ï€-A-type organic fluorophores with subtle structural change. Dyes and Pigments, 210, 111029.",3,cd0125,False
+GGGTTTGGGTTTGGGTTTGGG,2,"Cao, H. W., Lang, X. X., Chen, Y. S., Chen, H. W., Li, J. Z., Yu, X. F., ... & Wang, M. Q. (2023). Modulation of G4 DNA sensing behavior by triphenylamine-imidazole based DD-Ï€-A-type organic fluorophores with subtle structural change. Dyes and Pigments, 210, 111029.",3,cd0126,False
+CGGGCGGGGAAGGGGTGGGA,0,"Cao, H. W., Lang, X. X., Chen, Y. S., Chen, H. W., Li, J. Z., Yu, X. F., ... & Wang, M. Q. (2023). Modulation of G4 DNA sensing behavior by triphenylamine-imidazole based DD-Ï€-A-type organic fluorophores with subtle structural change. Dyes and Pigments, 210, 111029.",3,cd0127,False
+GGGTGGGTTTTGGGTTTGGG,1,"Chaires, J. B., Gray, R. D., Dean, W. L., Monsen, R., DeLeeuw, L. W., Stribinskis, V., & Trent, J. O. (2020). Human POT1 unfolds G-quadruplexes by conformational selection.Â Nucleic acids research,Â 48(9), 4976â€“4991. https://doi.org/10.1093/nar/gkaa202",3,cd0128,False
+TTAGGGTTAGGGTTAGGGTTAGGGTTA,2,"Chan, K., Chung, C. Y. S., & Yam, V. W. W. (2016). Parallel folding topology-selective label-free detection and monitoring of conformational and topological changes of different G-quadruplex DNAs by emission spectral changes via FRET of m PPE-Alaâ€“Pt (ii) complex ensemble. Chemical Science, 7(4), 2842-2855.",3,cd0129,False
+TGAGGGTGGGGAGGGTGGGGAA,0,"Chan, K., Chung, C. Y. S., & Yam, V. W. W. (2016). Parallel folding topology-selective label-free detection and monitoring of conformational and topological changes of different G-quadruplex DNAs by emission spectral changes via FRET of m PPE-Alaâ€“Pt (ii) complex ensemble. Chemical Science, 7(4), 2842-2855.",3,cd0130,False
+GGGCGCGGGAGGAAGGGGGCGGG,2,"Chan, K., Chung, C. Y. S., & Yam, V. W. W. (2016). Parallel folding topology-selective label-free detection and monitoring of conformational and topological changes of different G-quadruplex DNAs by emission spectral changes via FRET of m PPE-Alaâ€“Pt (ii) complex ensemble. Chemical Science, 7(4), 2842-2855.",3,cd0131,False
+TAGGGTAGGGTGGGTAGGG,0,"Chang, T. C., Chu, J. F., Tsai, Y. L., & Wang, Z. F. (2012). Structure conversion and structure separation of G-quadruplexes investigated by carbazole derivatives. Current pharmaceutical design, 18(14), 2002â€“2013. https://doi.org/10.2174/138161212799958503",3,cd0132,False
+GGGCGGGCCGGGGGCGGG,0,"Chen, H., Sun, H., Chai, Y., Zhang, S., Guan, A., Li, Q., ... & Tang, Y. (2019). Insulin-like growth factor type I selectively binds to G-quadruplex structures. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(1), 31-38.",3,cd0133,False
+GGGTGGGAGTAGTTCCCTGCTAAGGGA,0,"Chu, I. T., Tseng, T. Y., & Chang, T. C. (2019). Comparison and elucidation of structural diversity and variation of G-rich sequences with a single G-base difference. The Journal of Physical Chemistry B, 123(26), 5423-5431.",2,cd0134,False
+GGGTGGGAGTAGTTCCCTGCTAAGGGAGG,0,"Chu, I. T., Tseng, T. Y., & Chang, T. C. (2019). Comparison and elucidation of structural diversity and variation of G-rich sequences with a single G-base difference. The Journal of Physical Chemistry B, 123(26), 5423-5431.",2,cd0135,False
+GGAAGGGGTAGGCTATGG,1,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0136,False
+GGGTGGGAGTAGTTCTCTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0137,False
+GGGTGGGAGTAGTTCCCTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0138,False
+GGAAGGGGTAGGCTATGGG,1,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0139,False
+GGAAGGGGTAGGCTATGTG,2,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0140,False
+GTGTGGGAGTAGTTCCCTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0141,False
+GGGTGGGAGTAGTTCCCTGCTAATGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0142,False
+GGGTGGGAGTAGTTCCCTGCTAAGTGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0143,False
+GGGTGGGAGTAGTTTTTTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0144,False
+GGGTGGGAGTAGTTCCCTGCTATGGGTGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0145,False
+GGGTGGGAGTAGTTCCCTGCTAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0146,False
+GGGTGGGAGTAGTTTCCTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0147,False
+GGGTGGGAGTAGTTCCTTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0148,False
+GGGTGGGAGTAGTTCCCTGCTAAGGGAGTG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0149,False
+GGGTGGGAGTAGTTCCTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0150,False
+GGGTGTGAGTAGTTCCCTGCTAAGGGAGGG,0,"Chu, I. T., Wu, C. C., & Chang, T. C. (2019). G-quadruplex formation by single-base mutation or deletion of mitochondrial DNA sequences. Biochimica et Biophysica Acta (BBA)-General Subjects, 1863(2), 418-425.",2,cd0151,False
+AGGGCGGTGTGGGAAGATTTAAGAGGGGGAGG,0,"Cogoi, S., Paramasivam, M., Spolaore, B., & Xodo, L. E. (2008). Structural polymorphism within a regulatory element of the human KRAS promoter: formation of G4-DNA recognized by nuclear proteins. Nucleic acids research, 36(11), 3765â€“3780. https://doi.org/10.1093/nar/gkn120",2,cd0152,False
+AGGGCGGTGTGGGAAGAGGGAAGAGGGTTAGG,0,"Cogoi, S., Paramasivam, M., Spolaore, B., & Xodo, L. E. (2008). Structural polymorphism within a regulatory element of the human KRAS promoter: formation of G4-DNA recognized by nuclear proteins. Nucleic acids research, 36(11), 3765â€“3780. https://doi.org/10.1093/nar/gkn120",3,cd0153,False
+AGGGCGGTTTGGGAATAGGGAATAGGGGGAGG,0,"Cogoi, S., Paramasivam, M., Spolaore, B., & Xodo, L. E. (2008). Structural polymorphism within a regulatory element of the human KRAS promoter: formation of G4-DNA recognized by nuclear proteins. Nucleic acids research, 36(11), 3765â€“3780. https://doi.org/10.1093/nar/gkn120",3,cd0154,False
+GGGCGAAACGGGGCAGCAAGGGCAGAGAGGGGCTCCTGGG,0,"Craven, H. M., Bonsignore, R., Lenis, V., Santi, N., Berrar, D., Swain, M., ... & Hoffmann, K. F. (2021). Identifying and validating the presence of Guanine-Quadruplexes (G4) within the blood fluke parasite Schistosoma mansoni. PLoS Neglected Tropical Diseases, 15(2), e0008770.",3,cd0155,False
+GGGAGGGTGGGGAGGGTGGG,0,"Craven, H. M., Bonsignore, R., Lenis, V., Santi, N., Berrar, D., Swain, M., ... & Hoffmann, K. F. (2021). Identifying and validating the presence of Guanine-Quadruplexes (G4) within the blood fluke parasite Schistosoma mansoni. PLoS Neglected Tropical Diseases, 15(2), e0008770.",3,cd0156,False
+GGGTAACTGAGGGTTGGGCATGGGG,0,"Craven, H. M., Bonsignore, R., Lenis, V., Santi, N., Berrar, D., Swain, M., ... & Hoffmann, K. F. (2021). Identifying and validating the presence of Guanine-Quadruplexes (G4) within the blood fluke parasite Schistosoma mansoni. PLoS Neglected Tropical Diseases, 15(2), e0008770.",3,cd0157,False
+GGGTGGGTGTGGGTGGGAGGG,0,"Craven, H. M., Bonsignore, R., Lenis, V., Santi, N., Berrar, D., Swain, M., ... & Hoffmann, K. F. (2021). Identifying and validating the presence of Guanine-Quadruplexes (G4) within the blood fluke parasite Schistosoma mansoni. PLoS Neglected Tropical Diseases, 15(2), e0008770.",3,cd0158,False
+GGCGAGGATTGGCGTGGCCGGC,1,"Da Ros, S., Nicoletto, G., Rigo, R., Ceschi, S., Zorzan, E., Dacasto, M., ... & Sissi, C. (2020). G-Quadruplex modulation of SP1 functional binding sites at the KIT proximal promoter. International Journal of Molecular Sciences, 22(1), 329.",2,cd0159,False
+GGGGGTTGGGTATGGGGAGGGGGG,0,"Dahal, S., Siddiqua, H., Katapadi, V. K., Iyer, D., & Raghavan, S. C. (2022). Characterization of G4 DNA formation in mitochondrial DNA and their potential role in mitochondrial genome instability. The FEBS Journal, 289(1), 163-182.",3,cd0160,False
+ACTACGCGGGCGGGGGATATAGGG,0,"Dahal, S., Siddiqua, H., Katapadi, V. K., Iyer, D., & Raghavan, S. C. (2022). Characterization of G4 DNA formation in mitochondrial DNA and their potential role in mitochondrial genome instability. The FEBS Journal, 289(1), 163-182.",2,cd0161,False
+GGGGGGAATTAGGGAAGTCAGGGTTAGGG,0,"Dahal, S., Siddiqua, H., Katapadi, V. K., Iyer, D., & Raghavan, S. C. (2022). Characterization of G4 DNA formation in mitochondrial DNA and their potential role in mitochondrial genome instability. The FEBS Journal, 289(1), 163-182.",3,cd0162,False
+GGGACGCGGGCGGGGGATATAGGG,0,"Dahal, S., Siddiqua, H., Katapadi, V. K., Iyer, D., & Raghavan, S. C. (2022). Characterization of G4 DNA formation in mitochondrial DNA and their potential role in mitochondrial genome instability. The FEBS Journal, 289(1), 163-182.",3,cd0163,False
+GGGCTCTAGACTAGGTAGAGGGGGTGCTATAGGG,0,"Dahal, S., Siddiqua, H., Katapadi, V. K., Iyer, D., & Raghavan, S. C. (2022). Characterization of G4 DNA formation in mitochondrial DNA and their potential role in mitochondrial genome instability. The FEBS Journal, 289(1), 163-182.",2,cd0164,False
+TCTCGAGGGAGTTTAGGGGAGGGGGAGAGG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",2,cd0165,False
+GCGCGATTTAGGGGAGGGGAGGGGGAGAGG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",2,cd0166,False
+TCTCGATTTAGGGGAGGGGAGGGGGATATG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",2,cd0167,False
+TCTCGAGGGAGGGGAGGGGATTTTTAGAGG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",2,cd0168,False
+GCGCGAGGGAGGGGAGGGGAGGGGGAGAGG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",3,cd0169,False
+GCGCGATTTAGGGGAGGGGAGGGGGATATG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",2,cd0170,False
+TCTCGATTTAGGGGAGGGGAGGGGGAGAGG,0,"Das, K., Srivastava, M., & Raghavan, S. C. (2016). GNG motifs can replace a GGG stretch during G-quadruplex formation in a context dependent manner. PLoS One, 11(7), e0158794.",2,cd0171,False
+TTTTTTGGTTGGTGTGGTTGG,1,"De Rache, A., KejnovskÃ¡, I., VorlÃ­ÄkovÃ¡, M., & Buessâ€Herman, C. (2012). Elongated Thrombin Binding Aptamer: AGâ€Quadruplex Cationâ€Sensitive Conformational Switch. Chemistryâ€“A European Journal, 18(14), 4392-4400.",2,cd0172,False
+GTAGGTGGTTGGTGTGGTTGG,1,"De Rache, A., KejnovskÃ¡, I., VorlÃ­ÄkovÃ¡, M., & Buessâ€Herman, C. (2012). Elongated Thrombin Binding Aptamer: AGâ€Quadruplex Cationâ€Sensitive Conformational Switch. Chemistryâ€“A European Journal, 18(14), 4392-4400.",2,cd0173,False
+AGGGAAGGGAAGGGAGTCCGGGC,0,"Dutta, A., Maji, N., Sengupta, P., Banerjee, N., Kar, S., Mukherjee, G., ... & Basu, M. (2021). Promoter G-quadruplex favours epigenetic reprogramming-induced atypical expression of ZEB1 in cancer cells. Biochimica et Biophysica Acta (BBA)-General Subjects, 1865(8), 129899.",3,cd0174,False
+GTGGTGTGTTGGAAGTGTGAGTGAGTGTGAGGAGTT,1,"Dutta, A., Maji, N., Sengupta, P., Banerjee, N., Kar, S., Mukherjee, G., ... & Basu, M. (2021). Promoter G-quadruplex favours epigenetic reprogramming-induced atypical expression of ZEB1 in cancer cells. Biochimica et Biophysica Acta (BBA)-General Subjects, 1865(8), 129899.",2,cd0175,False
+TGGGGAGGGTGGGGAGGGT,0,"Eladl, A., Yamaoki, Y., Hoshina, S., Horinouchi, H., Kondo, K., Waga, S., ... & Katahira, M. (2021). Investigation of the interaction of human origin recognition complex subunit 1 with G-quadruplex DNAs of human c-myc promoter and telomere regions. International Journal of Molecular Sciences, 22(7), 3481.",3,cd0176,False
+AGGGAGTCGGGCAGGGGTGCTGGGA,2,"Fu, H., Yang, P., Hai, J., & Li, H. (2018). Utilization of circular dichroism and electrospray ionization mass spectrometry to understand the formation and conversion of G-quadruplex DNA at the human c-myb proto-oncogene. Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 203, 70-76.",3,cd0177,False
+TGTGGGGGTGGACTGGGTGGGTACC,0,"Fujita, K., Honda, T., Tsukakoshi, K., Ohno, H., & Ikebukuro, K. (2022). The state of water molecules induces changes in the topologies and interactions of G-quadruplex DNA aptamers in hydrated ionic liquid. Journal of Molecular Liquids, 366, 120175.",2,cd0178,False
+TAGGGACGGGCGGGCAGGGT,0,"Ghosh, A., Largy, E., & Gabelica, V. (2021). DNA G-quadruplexes for native mass spectrometry in potassium: a database of validated structures in electrospray-compatible conditions. Nucleic Acids Research, 49(4), 2333-2345.",3,cd0179,False
+GGGTAGGGAGCGGGAGAGGG,2,"Ghosh, A., Largy, E., & Gabelica, V. (2021). DNA G-quadruplexes for native mass spectrometry in potassium: a database of validated structures in electrospray-compatible conditions. Nucleic Acids Research, 49(4), 2333-2345.",3,cd0180,False
+AGGGAGGGCGCTGGGAGGATGG,0,"Guan, A. J., Shen, M. J., Xiang, J. F., Zhang, E. X., Li, Q., Sun, H. X., Wang, L. X., Xu, G. Z., Tang, Y. L., Xu, L. J., & Gong, H. Y. (2015). G-quadruplex induced chirality of methylazacalix[6]pyridine via unprecedented binding stoichiometry: en route to multiplex controlled molecular switch. Scientific reports, 5, 10479. https://doi.org/10.1038/srep10479",2,cd0181,False
+GGGTGGGGAGGGTGGGGAA,0,"Guan, A. J., Shen, M. J., Xiang, J. F., Zhang, E. X., Li, Q., Sun, H. X., Wang, L. X., Xu, G. Z., Tang, Y. L., Xu, L. J., & Gong, H. Y. (2015). G-quadruplex induced chirality of methylazacalix[6]pyridine via unprecedented binding stoichiometry: en route to multiplex controlled molecular switch. Scientific reports, 5, 10479. https://doi.org/10.1038/srep10479",3,cd0182,False
+TGAGGGTGGGTTTTTAGGGTGGGGAA,0,"Guan, A. J., Shen, M. J., Xiang, J. F., Zhang, E. X., Li, Q., Sun, H. X., Wang, L. X., Xu, G. Z., Tang, Y. L., Xu, L. J., & Gong, H. Y. (2015). G-quadruplex induced chirality of methylazacalix[6]pyridine via unprecedented binding stoichiometry: en route to multiplex controlled molecular switch. Scientific reports, 5, 10479. https://doi.org/10.1038/srep10479",3,cd0183,False
+GGGCTGGGCTTGGGCTGGG,2,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0184,False
+GGGCGGGTCTTGGGCGGGT,0,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0185,False
+GGGAGGGTTGGGGTGGG,0,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0186,False
+AGGGTTGGGAGGGTGGGT,0,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0187,False
+GGGCGGGTCTTGGGCTGGG,2,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0188,False
+AGGGTGGGTAGGGTGGGT,0,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0189,False
+AGGGTGGGTAGGGTTGGG,0,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0190,False
+AGGGTTGGGAGGGTTGGG,0,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0191,False
+GGGCGGGTCTGGGTCTGGG,2,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0192,False
+GGGCGGGTCGGGTTCGGGT,2,"Harkness, R. W., & Mittermaier, A. K. (2016). G-register exchange dynamics in guanine quadruplexes. Nucleic Acids Research, 44(8), 3481-3494.",3,cd0193,False
+TGGGTGGGTGGGTGGGT,0,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0194,False
+TGGGTTTTTGGGTTTTTGGGTTTTTGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0195,False
+AGGGTTAGGGTTTTTTTGGGTTAGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0196,False
+TGGGTTTGGGTTTGGGTTTGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0197,False
+AGGGTTAGGGTTTGGGTTAGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0198,False
+TGGGTTTTGGGTTTTGGGTTTTGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0199,False
+AGGGTTAGGGTTTTTTGGGTTAGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0200,False
+AGGGTTAGGGTTTTTGGGTTAGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0201,False
+TGGGTTTTTTGGGTTTTTTGGGTTTTTTGGGT,1,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0202,False
+AGGGTTAGGGTTAGGGTTAGGGT,2,"Hazel, P., Huppert, J., Balasubramanian, S., & Neidle, S. (2004). Loop-length-dependent folding of G-quadruplexes. Journal of the American Chemical Society, 126(50), 16405-16415.",3,cd0203,False
+TTGTTGTGGGTGGGTGGGT,0,"Heddi, B., MartÃ­n-Pintado, N., Serimbetov, Z., Kari, T. M. A., & Phan, A. T. (2016). G-quadruplexes with (4 n-1) guanines in the G-tetrad core: formation of a G-triadÂ· water complex and implication for small-molecule binding. Nucleic acids research, 44(2), 910-916.",2,cd0204,False
+TTGCGTGGGTGGGTGGGT,0,"Heddi, B., MartÃ­n-Pintado, N., Serimbetov, Z., Kari, T. M. A., & Phan, A. T. (2016). G-quadruplexes with (4 n-1) guanines in the G-tetrad core: formation of a G-triadÂ· water complex and implication for small-molecule binding. Nucleic acids research, 44(2), 910-916.",2,cd0205,False
+GGGTTGGGTAGGGTTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0206,False
+GGGTGGGTGGGTTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0207,False
+GGGAGGGAGGGTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0208,False
+GGGAGGGAGGGTTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0209,False
+GGGATGGGATGGGATGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0210,False
+GGGTGGGTGGGTAGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0211,False
+GGGTTGGGTAGGGTAGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0212,False
+GGGTTGGGTTGGGTTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0213,False
+GGGTAGGGTAGGGTAGGGTTAGCGTTA,2,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0214,False
+GGGTGGGAGGGTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0215,False
+GGGTAGGGTTGGGTAGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0216,False
+GGGTGGGTGGGATGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0217,False
+GGGAGGGAGGGTAGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0218,False
+GGGAGGGTGGGAGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0219,False
+GGGTTAGGGTTGGGTTAGGGTTAGCGTTA,2,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0220,False
+GGGAGGGAGGGAGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0221,False
+GGGTGGGTGGGTGGGTTAGCGTTA,0,"Hu, X., Yang, D., Yao, T., Gao, R., Wumaier, M., & Shi, S. (2018). Regulation of multi-factors (tail/loop/link/ions) for G-quadruplex enantioselectivity of Î”-and Î›-[Ru (bpy) 2 (dppz-idzo)] 2+. Dalton Transactions, 47(15), 5422-5430.",3,cd0222,False
+GAGGGAGGGGGTGTGTGTAGGGCT,2,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0223,False
+AAGGGGGTGGGCGGAAATGAGTGAGATGGGTGTTGGCCGGGTTTAGGAC,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0224,False
+CTGGGAGAGGGGCGAGGGGCTTAAAGCGGGCT,2,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",3,cd0225,False
+CTGGGCTTGGGTTTGTGTCTTGGGCGGGAT,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",3,cd0226,False
+TTGGGGAGGGGTGGTATATGTGTGGGAGTGGCA,2,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0227,False
+GAGGGGGTAGGGGGGCGATCCCGGGTG,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0228,False
+GAGGGGGTAGGGGGGCAATCCCGGGTG,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0229,False
+CAGGCGAGGGCCGGCGGGGGGGGTC,1,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0230,False
+TTGGGTGCGGGGTGAGGGGTCTTTGGCGGGCT,1,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",3,cd0231,False
+CAGGGTAACGGCTGGCGGGGGGGTC,2,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0232,False
+TTGGAGGGGGGCGAGGGTTTGGTGGGCT,1,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0233,False
+CAGGTGGCGGGGGTGGTTCTTGGTTTGGTGCAACAGGAA,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0234,False
+ATGGGGTGAGTTTGGGGGTTGGGCGTGGTG,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",2,cd0235,False
+GCGGGGCGTCTGAAGGTGGGTGGGTTTTGGGTAGGGATGTTTATTGCGGGGGGTC,0,"JedliÄka, P., Tokan, V., KejnovskÃ¡, I., Hobza, R., & KejnovskÃ½, E. (2023). Telomeric retrotransposons show propensity to form G-quadruplexes in various eukaryotic species. Mobile DNA, 14(1), 3.",3,cd0236,False
+AGGGGTGGCTGGGGCGGTCTAGGGTGGCGAGCCGGGC,2,"Kaiser, C. E., Van Ert, N. A., Agrawal, P., Chawla, R., Yang, D., & Hurley, L. H. (2017). Insight into the complexity of the i-motif and G-quadruplex DNA structures formed in the KRAS promoter and subsequent drug-induced gene repression. Journal of the American Chemical Society, 139(25), 8522-8536.",3,cd0237,False
+AGGGCGGTGTGGGAAGAGGGAAGAGGGGGA,0,"Kaiser, C. E., Van Ert, N. A., Agrawal, P., Chawla, R., Yang, D., & Hurley, L. H. (2017). Insight into the complexity of the i-motif and G-quadruplex DNA structures formed in the KRAS promoter and subsequent drug-induced gene repression. Journal of the American Chemical Society, 139(25), 8522-8536.",3,cd0238,False
+TGAGGGTAGGGTGGGTGGGTAA,0,"Karg, B., & Weisz, K. (2018). Loop Length Affects Synâ€“Anti Conformational Rearrangements in Parallel Gâ€Quadruplexes. Chemistryâ€“A European Journal, 24(40), 10246-10252.",3,cd0239,False
+AGGGCGGTGTGGGAAGAGGGAAGAGGGGGAGG,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",3,cd0240,False
+AGGGCGGTGTGGGAAGAGGGAAGAGGGGGAGGCAGTCGGCGAGG,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",3,cd0241,False
+AGGGCGGTGTGGGAAGAGGGAA,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0242,False
+CGGTGTGGGAAGAGGGAAGAGG,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0243,False
+AGGGCGGTGTGGGAATAGGGA,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0244,False
+AGGGCGGCGTGGGAATAGGGAA,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0245,False
+AGGGCGGTGTGGGAAGAGGGA,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0246,False
+TGTGGGAAGAGGGAAGAGGGTGAGG,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0247,False
+AGGGCGGTGCGGGAATAGGGAA,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0248,False
+AGGGCGGTGTGGGAAGAGGG,0,"Kerkour, A., Marquevielle, J., Ivashchenko, S., Yatsunyk, L. A., Mergny, J. L., & Salgado, G. F. (2017). High-resolution three-dimensional NMR structure of the KRAS proto-oncogene promoter reveals key features of a G-quadruplex involved in transcriptional regulation. Journal of Biological Chemistry, 292(19), 8082-8091.",2,cd0249,False
+GTGGTGGGTGGGTGGGT,0,"Khan, S., Singh, A., Nain, N., & Kukreti, S. (2022). Alkali cation-mediated topology displayed by an exonic G-rich sequence of TRPA1 gene. Journal of Biomolecular Structure and Dynamics, 1-12.",2,cd0250,False
+GGGGTTGGGGTTGGGGTTGGGG,2,"Kim, R., Youn, Y. S., Kang, M., & Kim, E. (2020). Platform-and label-free detection of lead ions in environmental and laboratory samples using G-quadraplex probes by circular dichroism spectroscopy. Scientific Reports, 10(1), 20461.",4,cd0251,False
+GGGTTTGGGTTTGGGTTGGG,0,"Kong, D. M., Ma, Y. E., Guo, J. H., Yang, W., & Shen, H. X. (2009). Fluorescent sensor for monitoring structural changes of G-quadruplexes and detection of potassium ion. Analytical chemistry, 81(7), 2678â€“2684. https://doi.org/10.1021/ac802558f",3,cd0252,False
+GGGTTGGGTTTGGGTGGG,0,"Kong, D. M., Ma, Y. E., Guo, J. H., Yang, W., & Shen, H. X. (2009). Fluorescent sensor for monitoring structural changes of G-quadruplexes and detection of potassium ion. Analytical chemistry, 81(7), 2678â€“2684. https://doi.org/10.1021/ac802558f",3,cd0253,False
+GGGTTTGGGTGGGTTTGGG,0,"Kong, D. M., Ma, Y. E., Guo, J. H., Yang, W., & Shen, H. X. (2009). Fluorescent sensor for monitoring structural changes of G-quadruplexes and detection of potassium ion. Analytical chemistry, 81(7), 2678â€“2684. https://doi.org/10.1021/ac802558f",3,cd0254,False
+GGGTTTGGGTTGGGTGGG,0,"Kong, D. M., Ma, Y. E., Guo, J. H., Yang, W., & Shen, H. X. (2009). Fluorescent sensor for monitoring structural changes of G-quadruplexes and detection of potassium ion. Analytical chemistry, 81(7), 2678â€“2684. https://doi.org/10.1021/ac802558f",3,cd0255,False
+TGGGTAGGGCGGGTTGGGAAA,0,"Kosman, J., Å»ukowski, K., & Juskowiak, B. (2018). Comparison of Characteristics and DNAzyme Activity of G4â€“Hemin Conjugates Obtained via Two Hemin Attachment Methods. Molecules, 23(6), 1400.",3,cd0256,False
+GGCGAGGAGGGGCGTGGCT,1,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0257,False
+GGCGAGGAGGGGCGTGGTTGGC,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0258,False
+TGGCGAGGAGGGGCGTGGCCGGC,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0259,False
+GGCGAGGAGGGGCGTGGTCGGC,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0260,False
+AGGCGAGGAGGGGCGTGGC,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0261,False
+GGCGAGGAGGGGCGTGGC,1,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0262,False
+GGCGAGGAGGGGCGTGGCC,1,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0263,False
+GGCGAGGAGGGGCGTGGCTGGC,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0264,False
+TGGCGAGGAGGGGCGTGGC,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0265,False
+GGCGAGGAGGGGCGTGGCCTTT,2,"Kotar, A., Rigo, R., Sissi, C., & Plavec, J. (2019). Two-quartet kit* G-quadruplex is formed via double-stranded pre-folded structure. Nucleic acids research, 47(5), 2641-2653.",2,cd0266,False
+GTGACGTAGGTTGGTGTGGTTGGGGCGTCAC,1,"Krauss, I. R., Napolitano, V., Petraccone, L., Troisi, R., Spiridonova, V., Mattia, C. A., & Sica, F. (2018). Duplex/quadruplex oligonucleotides: Role of the duplex domain in the stabilization of a new generation of highly effective anti-thrombin aptamers. International journal of biological macromolecules, 107, 1697-1705.",2,cd0267,False
+GTCCGTGGTAGGGCAGGTTGGGGTGAC,1,"Krauss, I. R., Napolitano, V., Petraccone, L., Troisi, R., Spiridonova, V., Mattia, C. A., & Sica, F. (2018). Duplex/quadruplex oligonucleotides: Role of the duplex domain in the stabilization of a new generation of highly effective anti-thrombin aptamers. International journal of biological macromolecules, 107, 1697-1705.",2,cd0268,False
+AGTCCGTGGTAGGGCAGGTTGGGGTGACT,1,"Krauss, I. R., Napolitano, V., Petraccone, L., Troisi, R., Spiridonova, V., Mattia, C. A., & Sica, F. (2018). Duplex/quadruplex oligonucleotides: Role of the duplex domain in the stabilization of a new generation of highly effective anti-thrombin aptamers. International journal of biological macromolecules, 107, 1697-1705.",2,cd0269,False
+CGCCTAGGTTGGGTAGGGTGGTGGCG,1,"Krauss, I. R., Napolitano, V., Petraccone, L., Troisi, R., Spiridonova, V., Mattia, C. A., & Sica, F. (2018). Duplex/quadruplex oligonucleotides: Role of the duplex domain in the stabilization of a new generation of highly effective anti-thrombin aptamers. International journal of biological macromolecules, 107, 1697-1705.",2,cd0270,False
+GGGGTTTAGGGTTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0271,False
+GGGGTTAGGGCTAGGGCTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0272,False
+GGGGTTAGGGTTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0273,False
+GGGTGAGGGTTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0274,False
+GGGTTAAGGGTTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0275,False
+GGGTTAAGGGTTGGGGTTGGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0276,False
+GGGGTAGGGTTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0277,False
+GGGGTAGGGGTAGGGGTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0278,False
+GGGTTAGGGTTAGGGGTTAGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0279,False
+GGGTTAGGGTAGGGGTTAGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0280,False
+GGGTGAGGGTTAGGGTTAGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0281,False
+GGGTTAGGGCTAGGGTTGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0282,False
+GGGTTAAGGGTTAGGGTGAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0283,False
+GGGTGAGGGTTGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0284,False
+GGGGTTGGGGTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0285,False
+GGGTTAGGGTTAGGGTTAAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0286,False
+GGGTTAGGGTTTGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0287,False
+GGGTAGGGTTGGGGTTGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0288,False
+GGGGTTAGGGGTTAGGGGTTAGGGG,1,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",4,cd0289,False
+GGGTAGGGTATGGTAGGGTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0290,False
+GGGTTCGGGTTCGGGTTCGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0291,False
+GGGTTGGGGTTGGGGTTGGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0292,False
+GGGGTTAGGGTTCGGGTTCGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0293,False
+GGGTTAGGGTTAGGGGTAAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0294,False
+GGGGGTGGGGGTTGGGGTTGGGG,1,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",4,cd0295,False
+GGGTGAGGGTGAGGGTGAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0296,False
+GGGTTAGGGGTTAGGGTAAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0297,False
+GGGTAGGGGTTAGGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0298,False
+GGGGTTAGGGGTTAGGGTTAGGG,2,"Lam, E. Y. N., Beraldi, D., Tannahill, D., & Balasubramanian, S. (2013). G-quadruplex structures are stable and detectable in human genomic DNA. Nature communications, 4(1), 1796.",3,cd0299,False
+TTAAGGGTTAGGGTTAGGGTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0300,False
+CGGGAGGGCGGGGAGGGC,0,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0301,False
+AGGGTTAGGGTTAGGGTTAGGGTTATA,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0302,False
+AGGGTAGGGTTAGGGTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0303,False
+TTAGGGTTAGGGTTAGGGTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0304,False
+TATTAAGGGTTAGGGTTAGGGTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0305,False
+CTGGGTGGGTGGGTGGGA,0,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0306,False
+AGGGTTAGGGTTTAGGGTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0307,False
+AGGGTTAGGGTTAGGGTTAGGGTTA,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0308,False
+AGGGTTAGGGTTAGGGTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0309,False
+TTGAGGGTGGGTAGGGTGGGTAAA,0,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0310,False
+AGGGTTAGGGTTAGGGTTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0311,False
+AGGGTTTAGGGTTAGGGTTAGGG,2,"Lang, X. X., Yu, Q. Q., Li, H. Y., Luo, Y., Yu, X. F., Wang, H. J., & Wang, M. Q. (2022). Identification of a non-planar imidazole-cored small molecule for selective telomeric G4 DNA targeting. Dyes and Pigments, 197, 109901.",3,cd0312,False
+GGGGTCTGGGTGCTGTGGGGTCTGGG,2,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0313,False
+GGGTTGGGTTTGGGTTTGGG,2,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0314,False
+GGGTTGGGTTGGGTTTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0315,False
+GGGTGGGTTTTTTGGGTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0316,False
+GGGTTTGGGTTGGGTTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0317,False
+GGGTTGGGTTTGGGTTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0318,False
+GGGTGGGTTTGGGTTTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0319,False
+GGGTTTGGGTTTGGGTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0320,False
+GGGTGTGGGTGTGGGTGTGGG,2,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0321,False
+GGGTTTAGGGTTTAGGGTTTAGGG,2,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0322,False
+TGGGGTTTTGGGGTTTTGGGGTTTTGGGGT,1,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",4,cd0323,False
+AGGGCGGTGTGGGAAGAGGGAAGAGGGGGAGGCAG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0324,False
+GGGCGGGCGCTAGGGAGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0325,False
+GGGCGGGGAGGGGGAAGGGA,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0326,False
+GGGTTAAGGGTTAAGGGTTAAGGG,2,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",3,cd0327,False
+GGGGGTTGGGGGTTGGGGGTTGGGGGTT,1,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex Turncoats: Cation-Dependent Folding and Stability of Quadruplex-DNA Double Switches. Journal of the American Chemical Society, 138(8), 2780â€“2792. https://doi.org/10.1021/jacs.5b13130",5,cd0328,False
+GGGTTGGGTTGGGTTGGG,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex turncoats: cation-dependent folding and stability of quadruplex-DNA double switches. Journal of the American Chemical Society, 138(8), 2780-2792.",3,cd0329,False
+TGGGTTGGGTTGGGTTGGGT,0,"Largy, E., Marchand, A., Amrane, S., Gabelica, V., & Mergny, J. L. (2016). Quadruplex turncoats: cation-dependent folding and stability of quadruplex-DNA double switches. Journal of the American Chemical Society, 138(8), 2780-2792.",3,cd0330,False
+GGGCCCGGGCGGGGTGGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0331,False
+GGGCGGGGCCCCCGGGCGGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0332,False
+GGGCCTCGCGGGCCAGTCGGGCGTCGCGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0333,False
+GGGGAGGCGGGGCGGGGCGGGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",4,cd0334,False
+GGACGAGGTGAAGGAGCAGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0335,False
+GGGCCGGGAGGGTGCAGGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0336,False
+GGGGCTGGGGAGGGGGGTGGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0337,False
+GGCTGGCCTGGGTGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0338,False
+GGTCAGGGGTCTGGGCGGG,1,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0339,False
+GGGCATGGGGACGGGGTTCAGCCTCCAGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0340,False
+GGGGTTGGGGGGAGGCGGGGAA,1,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0341,False
+GGGCACTCGGGTAGGGGGAGGACTAGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0342,False
+GGGCTGGGATGGGGCGGG,0,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0343,False
+GGCCCGGCTGGGCGCGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0344,False
+GGCACGGGCCACTTGGTGGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0345,False
+GGCTGGTGGAGAAGGTGCAGG,1,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0346,False
+GGCGGCCACTGGGCGCTGG,1,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0347,False
+GGGCGGGTGTCCCGGGTGTCGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0348,False
+GGGCGCCGAGGGGCAGGCGGGTCCCGGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0349,False
+GGACCTGCGGCTCCCTGGGCGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0350,False
+GGGGCGGGCCGGGGGCGGGGTCCCGGCGGGGCGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",4,cd0351,False
+GGCCCGAGGGCCGGTGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0352,False
+GGGTTTGGGTTTGGGGGTAGGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",3,cd0353,False
+GGGAGGGTCCGGGTTGCTGG,1,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0354,False
+GGGCGGCGGAGCTCAGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0355,False
+GGCCGGGAATAAGGCTCCAGG,2,"Lee, J., Teramoto, K., Yokoyama, T., Ueno, K., Tsukakoshi, K., Sode, K., & Ikebukuro, K. (2021). Data on G-quadruplex topology, and binding ability of G-quadruplex forming sequences found in the promoter region of biomarker proteins and those relations to the presence of nuclear localization signal in the proteins. Data in Brief, 36, 107028.",2,cd0356,False
+TAGGGTTAGGGTTAGGGTTAGGGTTTTTTTTTTTTTTT,2,"Lee, S., Kim, J., Han, S., & Park, C. J. (2020). Recognition and unfolding of c-MYC and telomeric G-quadruplex DNAs by the recQ C-terminal domain of human bloom syndrome helicase. ACS omega, 5(24), 14513-14522.",3,cd0357,False
+TAGGGTTAGGGTTAGGGTTAGGGTTTTTT,2,"Lee, S., Kim, J., Han, S., & Park, C. J. (2020). Recognition and unfolding of c-MYC and telomeric G-quadruplex DNAs by the recQ C-terminal domain of human bloom syndrome helicase. ACS omega, 5(24), 14513-14522.",3,cd0358,False
+TAGGGTTAGGGTTAGGGTTAGGGTTT,2,"Lee, S., Kim, J., Han, S., & Park, C. J. (2020). Recognition and unfolding of c-MYC and telomeric G-quadruplex DNAs by the recQ C-terminal domain of human bloom syndrome helicase. ACS omega, 5(24), 14513-14522.",3,cd0359,False
+GGTAGGGCAGGGCGCGAAGCATTCGCGGG,1,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",2,cd0360,False
+GGTTGGGCAGGTTGG,1,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",2,cd0361,False
+GCGCGAAGCATTCGCGGGGAGGTGGGTGGGT,0,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",2,cd0362,False
+GGTAGGGCAGGGGCAGG,1,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",2,cd0363,False
+AGGGCGCGAAGCATTCGCGGGGCTGGGTGGG,2,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",2,cd0364,False
+AGGGGCAGGGCTGGGTGGG,2,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",3,cd0365,False
+TTGGTAGGGTGGGTGGGCGCGAAGCATTCGCGG,0,"Lim, K. W., & Phan, A. T. (2013). Structural basis of DNA quadruplex-duplex junction formation. Angew. Chem, 52, 8566-8569.",2,cd0366,False
+AAGGGAGGGCGGCGGGGCAGGG,0,"Lin, C., Wu, G., Wang, K., Onel, B., Sakai, S., Shao, Y., & Yang, D. (2018). Molecular Recognition of the Hybridâ€2 Human Telomeric Gâ€quadruplex by Epiberberine: Insights into Conversion of Telomeric Gâ€quadruplex Structures. Angewandte Chemie, 130(34), 11054-11059.",3,cd0367,False
+TAGGGTTAGGGTTAGGGTTAGGGT,2,"Lin, C., Wu, G., Wang, K., Onel, B., Sakai, S., Shao, Y., & Yang, D. (2018). Molecular Recognition of the Hybridâ€2 Human Telomeric Gâ€quadruplex by Epiberberine: Insights into Conversion of Telomeric Gâ€quadruplex Structures. Angewandte Chemie, 130(34), 11054-11059.",3,cd0368,False
+TTAGGGTTAGGGTTAGGGTTAGGGT,2,"Lin, C., Wu, G., Wang, K., Onel, B., Sakai, S., Shao, Y., & Yang, D. (2018). Molecular Recognition of the Hybridâ€2 Human Telomeric Gâ€quadruplex by Epiberberine: Insights into Conversion of Telomeric Gâ€quadruplex Structures. Angewandte Chemie, 130(34), 11054-11059.",3,cd0369,False
+AGGGAGGCGTGGCCTGGGCGGGACTGGGGAGTGGC,2,"Lista, M. J., Jousset, A. C., Cheng, M., Saint-AndrÃ©, V., Perrot, E., Rodrigues, M., ... & Lavigne, M. (2023). DNA topoisomerase 1 represses HIV-1 promoter activity through its interaction with a guanine quadruplex present in the LTR sequence. Retrovirology, 20(1), 1-20.",3,cd0370,False
+GGGTTAGGGTTAGGGTTAGGG,2,"Liu, C., Zhou, B., Geng, Y., Tam, D. Y., Feng, R., Miao, H., ... & Zhu, G. (2019). A chair-type G-quadruplex structure formed by a human telomeric variant DNA in K+ solution. Chemical Science, 10(1), 218-226.",3,cd0371,False
+TGAGGCGTCAAAGAGAGAGAGAGAAGGGAGCGGGCGGGA,0,"Liu, M., Yu, K., Lian, W., Zhou, N., Wu, C., & Bao, J. (2023). G-Quadruplex Structures as a â€œSwitchâ€ Regulate ATF4 Expression in Ferroptotic HepG2 Cells. ACS Chemical Biology, 18(2), 273-284.",2,cd0372,False
+AGGGTAGGGTAGGGTAGGGT,2,"Liu, Y., Cheng, D., Ge, M., & Lin, W. (2016). The Truncated Human Telomeric Sequence forms a Hybrid-Type Intramolecular Mixed Parallel/antiparallel G-quadruplex Structure in K(+) Solution.Â Chemical biology & drug design,Â 88(1), 122â€“128. https://doi.org/10.1111/cbdd.12740",3,cd0373,False
+GAGTACCCGGGTGAGGGGCGGGGT,0,"Liu, Y., Lan, W., Wang, C., & Cao, C. (2018). A putative G-quadruplex structure in the proximal promoter of VEGFR-2 has implications for drug design to inhibit tumor angiogenesis. Journal of Biological Chemistry, 293(23), 8947-8955.",2,cd0374,False
+AGGTACCCGGGTGAGGGGCGGGGT,0,"Liu, Y., Lan, W., Wang, C., & Cao, C. (2018). A putative G-quadruplex structure in the proximal promoter of VEGFR-2 has implications for drug design to inhibit tumor angiogenesis. Journal of Biological Chemistry, 293(23), 8947-8955.",2,cd0375,False
+GGGTACCCGGATGAGGGGCGGGGT,0,"Liu, Y., Lan, W., Wang, C., & Cao, C. (2018). A putative G-quadruplex structure in the proximal promoter of VEGFR-2 has implications for drug design to inhibit tumor angiogenesis. Journal of Biological Chemistry, 293(23), 8947-8955.",2,cd0376,False
+AGGGCGGTGTGGGAAGAGGGAAGAGGGGGAG,2,"Lousen, B., Pedersen, S. K., RÄƒsÄƒdean, D. M., PantoÅŸ, G. D., & Pittelkow, M. (2021). Triggering Gâ€Quadruplex Conformation Switching with [7] Helicenes. Chemistryâ€“A European Journal, 27(19), 6064-6069.",3,cd0377,False
+GGGTGGGTGGGTGGGT,0,"Lv, M., Guo, Y., Ren, J., & Wang, E. (2019). Exploration of intramolecular split G-quadruplex and its analytical applications. Nucleic Acids Research, 47(18), 9502-9510.",3,cd0378,False
+GGGTGGGTGGTTGTGGGT,0,"Lv, M., Guo, Y., Ren, J., & Wang, E. (2019). Exploration of intramolecular split G-quadruplex and its analytical applications. Nucleic Acids Research, 47(18), 9502-9510.",2,cd0379,False
+GGGTGGGTGGTTTTTGTGGGT,0,"Lv, M., Guo, Y., Ren, J., & Wang, E. (2019). Exploration of intramolecular split G-quadruplex and its analytical applications. Nucleic Acids Research, 47(18), 9502-9510.",2,cd0380,False
+GGGTGGGTGGTTTTTTTTTTTTTTTTTTTTGTGGGT,0,"Lv, M., Guo, Y., Ren, J., & Wang, E. (2019). Exploration of intramolecular split G-quadruplex and its analytical applications. Nucleic Acids Research, 47(18), 9502-9510.",2,cd0381,False
+GGGTGGGTGGTTTTTTTTTTGTGGGT,0,"Lv, M., Guo, Y., Ren, J., & Wang, E. (2019). Exploration of intramolecular split G-quadruplex and its analytical applications. Nucleic Acids Research, 47(18), 9502-9510.",2,cd0382,False
+GGGGAGGGTGGGGAGGGTGGGGAAGGTGGGG,0,"Maiti, S., Chaudhury, N. K., & Chowdhury, S. (2003). Hoechst 33258 binds to G-quadruplex in the promoter region of human c-myc. Biochemical and biophysical research communications, 310(2), 505-512.",4,cd0383,False
+TGGGGTGGTGGTTGGGTGGTGGTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0384,False
+TGGTGGTGGTGGTTGTGGTGGTGGTTTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0385,False
+TGGTGGTGGTGGTTGTGGTGGTGGTTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0386,False
+TGGTGGTGGTGGTTTTGTGGTGGTGGTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0387,False
+TGGGGTGGTGGTTGTGGTGGTGGTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0388,False
+TGGTGGTGGTGGTTGGGTGGTGGTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0389,False
+GGTTGGTGTGGTTGGTTGTGGTGGTGGTG,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0390,False
+TGGTGGTGGTGGTTTGTGGTGGTGGTTGT,0,"Maity, A., Winnerdy, F. R., Chang, W. D., Chen, G., & Phan, A. T. (2020). Intra-locked G-quadruplex structures formed by irregular DNA G-rich motifs. Nucleic Acids Research, 48(6), 3315-3327.",2,cd0391,False
+AGGGTTAGGGTTAGGGTTAGGG,2,"Marchand, A., & Gabelica, V. (2016). Folding and misfolding pathways of G-quadruplex DNA. Nucleic acids research, gkw970.",3,cd0392,False
+TGAGGGTGGGGAGGGTGGGGAAGG,0,"Marchand, A., & Gabelica, V. (2016). Folding and misfolding pathways of G-quadruplex DNA. Nucleic acids research, gkw970.",3,cd0393,False
+TAGGGCCTTAGGGAAGGGATGGGA,2,"Maria Vianney, Y., Kandinata, P., Weisz, K., & Goretti Marianti Purwanto, M. (2023, September). Identification of DNA G-quadruplex Forming Sequence in Shrimp White Spot Syndrome Virus (WSSV). In E3S Web of Conferences (Vol. 374, p. 00040).",3,cd0394,False
+TGGGGAGGGTGGGGAGGGTGGGGAAGG,0,"Maria Vianney, Y., Kandinata, P., Weisz, K., & Goretti Marianti Purwanto, M. (2023, September). Identification of DNA G-quadruplex Forming Sequence in Shrimp White Spot Syndrome Virus (WSSV). In E3S Web of Conferences (Vol. 374, p. 00040).",3,cd0395,False
+TCTGGGAGGGAAGGGGAGGGTTA,0,"Maria Vianney, Y., Kandinata, P., Weisz, K., & Goretti Marianti Purwanto, M. (2023, September). Identification of DNA G-quadruplex Forming Sequence in Shrimp White Spot Syndrome Virus (WSSV). In E3S Web of Conferences (Vol. 374, p. 00040).",3,cd0396,False
+TGGGGCGTCAAAGGGAGGGAGGGAAGGGAGCGGGCGGGA,0,"Maria Vianney, Y., Kandinata, P., Weisz, K., & Goretti Marianti Purwanto, M. (2023, September). Identification of DNA G-quadruplex Forming Sequence in Shrimp White Spot Syndrome Virus (WSSV). In E3S Web of Conferences (Vol. 374, p. 00040).",3,cd0397,False
+AGGGTTAGGGTTAGGGTTAGGGTT,2,"Martino, L., Pagano, B., Fotticchia, I., Neidle, S., & Giancola, C. (2009). Shedding light on the interaction between TMPyP4 and human telomeric quadruplexes. The journal of physical chemistry. B, 113(44), 14779â€“14786. https://doi.org/10.1021/jp9066394",3,cd0398,False
+CGGGGCGAGCCTTGGGCGGGGT,2,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution",2,cd0399,False
+CAGGGCGGGCCTTGGGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0400,False
+CAGGGCGGGCCGGGGGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0401,False
+CGGGGCAGGCCGGGGGCGGGGT,2,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0402,False
+TTGGGTGGATGGGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0403,False
+TTGGGTGGGTGAGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0404,False
+TTGGGTGGGTAGGTGGGT,1,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0405,False
+CGGGGCGGGCCTTGGGCGAGGT,1,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0406,False
+TTGGGTAGGTGGGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0407,False
+TTGGGTGGGTGGATGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0408,False
+CGGGGCGGGCCTTGGGCGGGAT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0409,False
+CGGGGCGGGCCTTGAGCGGGGT,2,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0410,False
+TTGGATGGGTGGGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0411,False
+TTGGGTGAGTGGGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0412,False
+CGAGGCGGGCCGGGGGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0413,False
+TTGGGTGGGTGGGTAGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0414,False
+CGGGGCGGGCCGGGGGCGGGAT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0415,False
+TTAGGTGGGTGGGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0416,False
+CGGGGCGGGCCGGGGACGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0417,False
+TTGGGTGGGTGGGTGAGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0418,False
+CGGGACGGGCCTTGGGCGGGGT,2,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0419,False
+CGGGGCGGGCCGGGAGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0420,False
+CGGGGCGGGCCGAGGGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0421,False
+CGGGGCGGGCCAGGGGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",3,cd0422,False
+CGGAGCGGGCCGGGGGCGGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0423,False
+TTGGGTGGGTGGGTGGAT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0424,False
+TTGAGTGGGTGGGTGGGT,0,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0425,False
+CGGGGCGGGCCTTGGACGGGGT,2,"Maruyama, R., Makino, K., Yoshitomi, T., Yui, H., Furusho, H., & Yoshimoto, K. (2018). Estimation of G-quartet-forming guanines in parallel-type G-quadruplexes by optical spectroscopy measurements of their single-nucleobase substitution sequences. Analyst, 143(17), 4022-4026.",2,cd0426,False
+GGGGTAGGGCAGGGGACACAGGGTAGGG,2,"MaruÅ¡iÄ, M., & Plavec, J. (2015). The Effect of DNA Sequence Directionality on Gâ€Quadruplex Folding. Angewandte Chemie International Edition, 54(40), 11716-11719.",3,cd0427,False
+GGGCAGGGGACACAGGGTAGGG,2,"MaruÅ¡iÄ, M., & Plavec, J. (2015). The Effect of DNA Sequence Directionality on Gâ€Quadruplex Folding. Angewandte Chemie International Edition, 54(40), 11716-11719.",3,cd0428,False
+GGGATGGGACACAGGGGACGGGATGGG,2,"MaruÅ¡iÄ, M., & Plavec, J. (2015). The Effect of DNA Sequence Directionality on Gâ€Quadruplex Folding. Angewandte Chemie International Edition, 54(40), 11716-11719.",3,cd0429,False
+TGGGACACAGGGGACGGGATGGG,2,"MaruÅ¡iÄ, M., & Plavec, J. (2015). The Effect of DNA Sequence Directionality on Gâ€Quadruplex Folding. Angewandte Chemie International Edition, 54(40), 11716-11719.",3,cd0430,False
+GGGTAGGGCAGGGGACACAGGGTAGGG,2,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0431,False
+AGTGGTACAGGGGGTCGTACAGGGTACATTCCATTGGGTGGGCG,0,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0432,False
+GGGTAGGACAGGGGACACAGGGTAGGG,2,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0433,False
+AGTGGTACAGGGGGTCGTACAGGGTACATTCCATTGGGGGGGCG,0,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0434,False
+GGGTAGGGCAGGGGACATAGGGTAGGG,2,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0435,False
+AGTGGTACAGGGGGTCGTACAGGGTACATTCCCTTGGGTGGGCG,0,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0436,False
+GGGCAGGGTGGGGCAATTTAGGG,0,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0437,False
+GGGCAGGGTAGGGCAAGTTAGGG,1,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0438,False
+GGGTAGGGCAGGGGACACAGGATAGGG,2,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0439,False
+AGTGGTACCGGGGGTCGTACAGGGTACATTCCATTGGGTGGGCG,0,"MaruÅ¡iÄ, M., HoÅ¡njak, L., KrafÄikova, P., Poljak, M., Viglasky, V., & Plavec, J. (2017). The effect of single nucleotide polymorphisms in G-rich regions of high-risk human papillomaviruses on structural diversity of DNA. Biochimica et Biophysica Acta (BBA)-General Subjects, 1861(5), 1229-1236.",3,cd0440,False
+GGGGCGGGACCGGGGAGAGGG,1,"Matsumoto, S., Tateishi-Karimata, H., Ohyama, T., & Sugimoto, N. (2021). Effect of DNA modifications on the transition between canonical and non-canonical DNA structures in CpG islands during senescence. RSC advances, 11(59), 37205-37217.",3,cd0441,False
+TGGGGGCCGAGGCGGGGCTTGGG,2,"Mazzini, S., Princiotto, S., Artali, R., Musso, L., AviÃ±Ã³, A., Eritja, R., Gargallo, R., & Dallavalle, S. (2022). Exploring the Interaction of G-quadruplex Binders with a (3 + 1) Hybrid G-quadruplex Forming Sequence within the PARP1 Gene Promoter Region.Â Molecules (Basel, Switzerland),Â 27(15), 4792. https://doi.org/10.3390/molecules27154792",2,cd0442,False
+CTGGGAAGAGCTGGGGGAGGAGA,0,"Meier-Stephenson, V., Badmalia, M. D., Mrozowich, T., Lau, K. C., Schultz, S. K., Gemmill, D. L., ... & Patel, T. R. (2021). Identification and characterization of a G-quadruplex structure in the pre-core promoter region of hepatitis B virus covalently closed circular DNA. Journal of Biological Chemistry, 296.",2,cd0443,False
+CTGGGAGGAGCTGGGGAAGGAGA,0,"Meier-Stephenson, V., Badmalia, M. D., Mrozowich, T., Lau, K. C., Schultz, S. K., Gemmill, D. L., ... & Patel, T. R. (2021). Identification and characterization of a G-quadruplex structure in the pre-core promoter region of hepatitis B virus covalently closed circular DNA. Journal of Biological Chemistry, 296.",2,cd0444,False
+CTGGGAGGAGCTGGGGGAGGAGA,0,"Meier-Stephenson, V., Badmalia, M. D., Mrozowich, T., Lau, K. C., Schultz, S. K., Gemmill, D. L., ... & Patel, T. R. (2021). Identification and characterization of a G-quadruplex structure in the pre-core promoter region of hepatitis B virus covalently closed circular DNA. Journal of Biological Chemistry, 296.",2,cd0445,False
+CTGGGAAGAGCTGGGGAAGGAGA,0,"Meier-Stephenson, V., Badmalia, M. D., Mrozowich, T., Lau, K. C., Schultz, S. K., Gemmill, D. L., ... & Patel, T. R. (2021). Identification and characterization of a G-quadruplex structure in the pre-core promoter region of hepatitis B virus covalently closed circular DNA. Journal of Biological Chemistry, 296.",2,cd0446,False
+CGGGCACGGGAAAAAGGGAACGGGAAC,2,"Mikek, C. G., West, S. J., Gwin, J. C., Dayal, N., Sintim, H. O., & Lewis, E. A. (2018). Berenil binds tightly to parallel and mixed parallel/antiparallel G-quadruplex motifs with varied thermodynamic signatures. ACS omega, 3(9), 11582-11591.",3,cd0447,False
+GGGCAATATGGGAAAAGGGAAAAGGGAAAA,2,"Mikek, C. G., West, S. J., Gwin, J. C., Dayal, N., Sintim, H. O., & Lewis, E. A. (2018). Berenil binds tightly to parallel and mixed parallel/antiparallel G-quadruplex motifs with varied thermodynamic signatures. ACS omega, 3(9), 11582-11591.",3,cd0448,False
+TGGGGAGGGTTTTTAGGGTGGGGA,0,"Mikek, C. G., West, S. J., Gwin, J. C., Dayal, N., Sintim, H. O., & Lewis, E. A. (2018). Berenil binds tightly to parallel and mixed parallel/antiparallel G-quadruplex motifs with varied thermodynamic signatures. ACS omega, 3(9), 11582-11591.",3,cd0449,False
+GGGCAATATGGGAAAAGGGAAAAAGGGAAA,2,"Mikek, C. G., West, S. J., Gwin, J. C., Dayal, N., Sintim, H. O., & Lewis, E. A. (2018). Berenil binds tightly to parallel and mixed parallel/antiparallel G-quadruplex motifs with varied thermodynamic signatures. ACS omega, 3(9), 11582-11591.",3,cd0450,False
+TTTTTAGGGTGGGGAGGGTGGGGA,0,"Mikek, C. G., West, S. J., Gwin, J. C., Dayal, N., Sintim, H. O., & Lewis, E. A. (2018). Berenil binds tightly to parallel and mixed parallel/antiparallel G-quadruplex motifs with varied thermodynamic signatures. ACS omega, 3(9), 11582-11591.",3,cd0451,False
+GGGCTAGTGGGGGGAGGG,0,"Mishra, S. K., Jain, N., Shankar, U., Tawani, A., Sharma, T. K., & Kumar, A. (2019). Characterization of highly conserved G-quadruplex motifs as potential drug targets in Streptococcus pneumoniae. Scientific Reports, 9(1), 1-13.",2,cd0452,False
+GGGCTAATAGGGAGAGCAGGGACGGGG,0,"Mishra, S. K., Jain, N., Shankar, U., Tawani, A., Sharma, T. K., & Kumar, A. (2019). Characterization of highly conserved G-quadruplex motifs as potential drug targets in Streptococcus pneumoniae. Scientific Reports, 9(1), 1-13.",3,cd0453,False
+GGGCAACTTGGCTGGGGTCTAGTTCCACGGGACGGG,2,"Mishra, S. K., Jain, N., Shankar, U., Tawani, A., Sharma, T. K., & Kumar, A. (2019). Characterization of highly conserved G-quadruplex motifs as potential drug targets in Streptococcus pneumoniae. Scientific Reports, 9(1), 1-13.",3,cd0454,False
+GGGCGGCGGTGGCATGGGAATGCCGATGGG,0,"Mishra, S. K., Shankar, U., Jain, N., Sikri, K., Tyagi, J. S., Sharma, T. K., ... & Kumar, A. (2019). Characterization of G-quadruplex motifs in espB, espK, and cyp51 genes of Mycobacterium tuberculosis as potential drug targets. Molecular Therapy-Nucleic Acids, 16, 698-706.",2,cd0455,False
+GGGGATCGGGGAAGTCTTCGGGGATCCGGTTGGAGATCGCCGGGG,0,"Mishra, S. K., Shankar, U., Jain, N., Sikri, K., Tyagi, J. S., Sharma, T. K., ... & Kumar, A. (2019). Characterization of G-quadruplex motifs in espB, espK, and cyp51 genes of Mycobacterium tuberculosis as potential drug targets. Molecular Therapy-Nucleic Acids, 16, 698-706.",2,cd0456,False
+GGGGTTCCCGGGGTGATCGGGGTTCCCGGGG,0,"Mishra, S. K., Shankar, U., Jain, N., Sikri, K., Tyagi, J. S., Sharma, T. K., ... & Kumar, A. (2019). Characterization of G-quadruplex motifs in espB, espK, and cyp51 genes of Mycobacterium tuberculosis as potential drug targets. Molecular Therapy-Nucleic Acids, 16, 698-706.",4,cd0457,False
+TGAGGGTGGGTGGGACGCGCAGCGTGGGTAA,0,"Mohr, S., Jana, J., Vianney, Y. M., & Weisz, K. (2021). Expanding the Topological Landscape by a Gâ€Column Flip of a Parallel Gâ€Quadruplex. Chemistryâ€“A European Journal, 27(40), 10437-10447.",3,cd0458,False
+TGAGGGTGGGTGGGTCAGGGTAA,0,"Mohr, S., Jana, J., Vianney, Y. M., & Weisz, K. (2021). Expanding the Topological Landscape by a Gâ€Column Flip of a Parallel Gâ€Quadruplex. Chemistryâ€“A European Journal, 27(40), 10437-10447.",3,cd0459,False
+TGAGGGTGGGTGGGGCGCGCAGCGCGGGTAA,0,"Mohr, S., Jana, J., Vianney, Y. M., & Weisz, K. (2021). Expanding the Topological Landscape by a Gâ€Column Flip of a Parallel Gâ€Quadruplex. Chemistryâ€“A European Journal, 27(40), 10437-10447.",3,cd0460,False
+TTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGG,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0461,False
+AGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTT,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0462,False
+TTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTT,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0463,False
+AGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGT,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0464,False
+GGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTT,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0465,False
+TTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGG,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0466,False
+TTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGT,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0467,False
+TAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTT,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0468,False
+TAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGG,2,"Monsen, R. C., Chakravarthy, S., Dean, W. L., Chaires, J. B., & Trent, J. O. (2021). The solution structures of higher-order human telomere G-quadruplex multimers. Nucleic acids research, 49(3), 1749-1768.",3,cd0469,False
+AGGGTCAGGGTCAGGGTCAGGG,2,"Nadai, M., Doria, F., Germani, L., Richter, S. N., & Freccero, M. (2015). A Photoreactive Gâ€Quadruplex Ligand Triggered by Green Light. Chemistryâ€“A European Journal, 21(6), 2330-2334.",3,cd0470,False
+AGGGTTCGGGTTCGGGTTCGGG,2,"Nadai, M., Doria, F., Germani, L., Richter, S. N., & Freccero, M. (2015). A Photoreactive Gâ€Quadruplex Ligand Triggered by Green Light. Chemistryâ€“A European Journal, 21(6), 2330-2334.",3,cd0471,False
+AGGGTTTGGGTTTGGGTTTGGG,2,"Nadai, M., Doria, F., Germani, L., Richter, S. N., & Freccero, M. (2015). A Photoreactive Gâ€Quadruplex Ligand Triggered by Green Light. Chemistryâ€“A European Journal, 21(6), 2330-2334.",3,cd0472,False
+TAGGGTTAGGGTTATGGTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0473,False
+TAGGGTTAGGGTTAGGGTTAGT,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0474,False
+TAGGGTTATGGTTAGGGTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0475,False
+TAGGTTTAGGGTTAGGGTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0476,False
+TAGGGTTAGGGTTAGGGTTATG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0477,False
+TAGGGTTAGGTTTAGGGTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0478,False
+TAGGGTTAGGGTTAGGTTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0479,False
+TAGGGTTAGTGTTAGGGTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0480,False
+TATGGTTAGGGTTAGGGTTAGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0481,False
+GGTTGGTTTGGTTGG,1,"Nagano, M., Nakano, S., & Yoshimoto, K. (2022). Evaluation of G-quartet-forming deoxyguanines in antiparallel G-quadruplexes using optical spectroscopy and deoxyguanine-to-deoxythymidine scanning. Analytical Biochemistry, 658, 114903.",2,cd0482,False
+GGGCGCGGGAGGAAGGGTTCGGG,2,"Nagesh, N., Buscaglia, R., Dettler, J. M., & Lewis, E. A. (2010). Studies on the site and mode of TMPyP4 interactions with Bcl-2 promoter sequence G-Quadruplexes. Biophysical journal, 98(11), 2628-2633.",3,cd0483,False
+TCGGCGGGAGGGCGGGGCGGGGCGGA,0,"Nain, N., Singh, A., Khan, S., & Kukreti, S. (2023). G-quadruplex formation at human DAT1 gene promoter: Effect of cytosine methylation. Biochemistry and Biophysics Reports, 34, 101464.",3,cd0484,False
+GAAGGAGGGCAGGAGGGCTCTGGGTGGGTCTGT,0,"Nambiar, M., Goldsmith, G., Moorthy, B. T., Lieber, M. R., Joshi, M. V., Choudhary, B., ... & Raghavan, S. C. (2011). Formation of a G-quadruplex at the BCL2 major breakpoint region of the t (14; 18) translocation in follicular lymphoma. Nucleic acids research, 39(3), 936-948.",3,cd0485,False
+GGGAGGGAGGGAGGGAGGGA,0,"NovÃ½, J., BÃ¶hm, S., KrÃ¡lovÃ¡, J., KrÃ¡l, V., & UrbanovÃ¡, M. (2008). Formation and temperature stability of G-quadruplex structures studied by electronic and vibrational circular dichroism spectroscopy combined with ab initio calculations. Biopolymers, 89(2), 144â€“152. https://doi.org/10.1002/bip.20875",3,cd0486,False
+GGGATTGGGATTGGGATTGGGATT,2,"Olejko, L., Dutta, A., Shahsavar, K., & Bald, I. (2022). Influence of Different Salts on the G-Quadruplex Structure Formed from the Reversed Human Telomeric DNA Sequence.Â International journal of molecular sciences,Â 23(20), 12206. https://doi.org/10.3390/ijms232012206",3,cd0487,False
+GGGTTGGGTGTGGGTTGGG,2,"Olsen, C. M., Gmeiner, W. H., & Marky, L. A. (2006). Unfolding of G-quadruplexes: energetic, and ion and water contributions of G-quartet stacking. The Journal of Physical Chemistry B, 110(13), 6962-6969.",3,cd0488,False
+CGGGGCAGGGAGGGTGGACG,0,"Onel, B., Carver, M., Agrawal, P., Hurley, L. H., & Yang, D. (2018). The 3â€²-end region of the human PDGFR-Î² core promoter nuclease hypersensitive element forms a mixture of two unique end-insertion G-quadruplexes. Biochimica et Biophysica Acta (BBA)-General Subjects, 1862(4), 846-854.",2,cd0489,False
+CGGGGCAGGGAGGGTGGAC,0,"Onel, B., Carver, M., Agrawal, P., Hurley, L. H., & Yang, D. (2018). The 3â€²-end region of the human PDGFR-Î² core promoter nuclease hypersensitive element forms a mixture of two unique end-insertion G-quadruplexes. Biochimica et Biophysica Acta (BBA)-General Subjects, 1862(4), 846-854.",2,cd0490,False
+TTCAGGGCAGGGAGGGTGGACGT,0,"Onel, B., Carver, M., Agrawal, P., Hurley, L. H., & Yang, D. (2018). The 3â€²-end region of the human PDGFR-Î² core promoter nuclease hypersensitive element forms a mixture of two unique end-insertion G-quadruplexes. Biochimica et Biophysica Acta (BBA)-General Subjects, 1862(4), 846-854.",2,cd0491,False
+GGGGCCGGGGCCGGGGCCGGGG,1,"Ozcan, K. A., Ghaffari, L. T., & Haeusler, A. R. (2021). The effects of molecular crowding and CpG hypermethylation on DNA G-quadruplexes formed by the C9orf72 nucleotide repeat expansion. Scientific Reports, 11(1), 23213.",4,cd0492,False
+CCGTGGCGGGCGGGAGGTGGGAG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0493,False
+CTGAGGTGGGCGGGCGGGCC,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0494,False
+GCGGGAGGGAGGAGAGGGCT,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0495,False
+CTGATGGAGGGAGGGAGGGAA,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0496,False
+CTGAATGGAGGGAGGGAGGGTG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0497,False
+ACGGGCAGCGGTGGGTGGGTC,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0498,False
+CCGTGGCGGGCGGGAGGTGGG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0499,False
+TTGGGCGGAGCGGGAGGGG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0500,False
+GAGCTGGAGGGAGGGAGGGAG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0501,False
+AGGGGTGGGAGGGAGGAGAG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0502,False
+TCGGGTGGAGTAGTGGTCGGGTC,2,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0503,False
+GAGGGCGGGAAGGTGCGGGAA,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0504,False
+TAGAGGCGGGAGTGGAGGGCG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0505,False
+ATGCGGAGGGACTGGGCGGGTC,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0506,False
+GAGGGCGGAGAGAGGCGGGAA,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0507,False
+GAGATCGGTGGGAGGGAGGGTG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0508,False
+ACGAGGCAGGGCGGGCGGGCG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0509,False
+TTGTGGTGGGAAAGGGAGGGTG,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0510,False
+GTGGGTTGTGGTAGGGAGGGTA,2,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0511,False
+GTGGGTGAGGAGGGAGGGTT,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0512,False
+ATGAGGTCTGGGCTGTGGTGGGAC,2,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0513,False
+CAGTGGCGGGAGGGCGGGCT,0,"Papp, C., Mukundan, V. T., Jenjaroenpun, P., Winnerdy, F. R., Ow, G. S., Phan, A. T., & Kuznetsov, V. A. (2023). Stable bulged G-quadruplexes in the human genome: identification, experimental validation and functionalization. Nucleic Acids Research, 51(9), 4148-4177.",2,cd0514,False
+CGGGGCGGGGCGGGGGCGGGGGCG,0,"Paramasivam, M., Membrino, A., Cogoi, S., Fukuda, H., Nakagama, H., & Xodo, L. E. (2009). Protein hnRNP A1 and its derivative Up1 unfold quadruplex DNA in the human KRAS promoter: implications for transcription. Nucleic acids research, 37(9), 2841â€“2853. https://doi.org/10.1093/nar/gkp138",4,cd0515,False
+AAGGGTGGGTGGGTGGGT,0,"Perenon, M., Bonnet, H., Lavergne, T., Dejeu, J., & Defrancq, E. (2020). Surface plasmon resonance study of the interaction of N-methyl mesoporphyrin IX with G-quadruplex DNA. Physical Chemistry Chemical Physics, 22(7), 4158-4164.",3,cd0516,False
+TTAGGGTTAGGGTTAGGGGGGTT,2,"Perenon, M., Bonnet, H., Lavergne, T., Dejeu, J., & Defrancq, E. (2020). Surface plasmon resonance study of the interaction of N-methyl mesoporphyrin IX with G-quadruplex DNA. Physical Chemistry Chemical Physics, 22(7), 4158-4164.",2,cd0517,False
+AGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGG,2,"Pirota, V., Platella, C., Musumeci, D., Benassi, A., Amato, J., Pagano, B., Colombo, G., Freccero, M., Doria, F., & Montesarchio, D. (2021). On the binding of naphthalene diimides to a human telomeric G-quadruplex multimer model.Â International journal of biological macromolecules,Â 166, 1320â€“1334. https://doi.org/10.1016/j.ijbiomac.2020.11.013",3,cd0518,False
+TGGGGAGGGTGGGGAGGGTGGGGAAGGTGGGGA,0,"Platella, C., Capasso, D., Riccardi, C., Musumeci, D., DellaGreca, M., & Montesarchio, D. (2021). Natural compounds from Juncus plants interacting with telomeric and oncogene G-quadruplex structures as potential anticancer agents. Organic & Biomolecular Chemistry, 19(45), 9953-9965.",4,cd0519,False
+GGGCGGGCGGGCGGG,0,"Qiao, J. Q., Cao, Z. M., Liang, C., Chen, H. J., Zheng, W. J., & Lian, H. Z. (2018). Study on the polymorphism of G-quadruplexes by reversed-phase HPLC and LCâ€“MS. Journal of Chromatography A, 1542, 61-71.",3,cd0520,False
+GGGGTTATGGGGGACGTGACGGGGGTAAGGGCTGGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",4,cd0521,False
+GGGTACCAGGGAGGAGGGGTTAAGAGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",2,cd0522,False
+GGGTGGGAGGGACTTTTGCGGGTAGTGCATGCTAAGATGAACGGGTGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",3,cd0523,False
+GGGTGGGAGGGACTTTTGCGGGTAGTGCATGCTAAGATGAACGGGTGGGCTGGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",3,cd0524,False
+GGGTAGTGCATGCTAAGATGAACGGGTGGGCTGGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",2,cd0525,False
+GCGGAGGGAGGAGAGGGACGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",2,cd0526,False
+GGGGGCCGCGGAGGGAGGAGAGGGACGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",3,cd0527,False
+GGGCACGGGGAAAAGAGGGGCGGACACGGGG,2,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",3,cd0528,False
+GGGGTGGGAGGGACTTTTGCGGGTAGTGCATGCTAAGATGAACGGGTGGGCTGGGG,0,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",3,cd0529,False
+GGGGCACCCGGGTGTGGCGCTACGGG,1,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",2,cd0530,False
+GGGCCACTCGGGGAATCGCGGCGTTTTTGGGG,2,"Ravichandran, S., Kim, Y. E., Bansal, V., Ghosh, A., Hur, J., Subramani, V. K., ... & Ahn, J. H. (2018). Genome-wide analysis of regulatory G-quadruplexes affecting gene expression in human cytomegalovirus. PLoS Pathogens, 14(9), e1007334.",2,cd0531,False
+CGGGCGGGCGCGAGGGAGGGG,0,"Roy, S., Ali, A., Kamra, M., Muniyappa, K., & Bhattacharya, S. (2020). Specific stabilization of promoter G-Quadruplex DNA by 2, 6-disubstituted amidoanthracene-9, 10-dione based dimeric distamycin analogues and their selective cancer cell cytotoxicity. European Journal of Medicinal Chemistry, 195, 112202.",3,cd0532,False
+CGGGGCGGGCCGGGGGCGGGGT,0,"Roy, S., Chakraborty, N., Maiti, B., Muniyappa, K., & Bhattacharya, S. (2023). Design and Synthesis of Xanthone Analogues Conjugated with Azaâ€aromatic Substituents as Promising Gâ€Quadruplex Stabilizing Ligands and their Selective Cancer Cell Cytotoxic Action. ChemBioChem, 24(4), e202200609.",3,cd0533,False
+GGGTTAGGGTTAGGGTTAGGGTTA,2,"Rujan, I. N., Meleney, J. C., & Bolton, P. H. (2005). Vertebrate telomere repeat DNAs favor external loop propeller quadruplex structures in the presence of high concentrations of potassium. Nucleic acids research, 33(6), 2022-2031.",3,cd0534,False
+AGGTTAGGGTTAAGGTTAGGG,1,"Sagi, J., Renciuk, D., Tomasko, M., & VorlÃ­ckovÃ¡, M. (2010). Quadruplexes of human telomere DNA analogs designed to contain G:A:G:A, G:G:A:A, and A:A:A:A tetrads. Biopolymers, 93(10), 880â€“886. https://doi.org/10.1002/bip.21481",2,cd0535,False
+GGGTTAGGATTAGGGTTAGGA,1,"Sagi, J., Renciuk, D., Tomasko, M., & VorlÃ­ckovÃ¡, M. (2010). Quadruplexes of human telomere DNA analogs designed to contain G:A:G:A, G:G:A:A, and A:A:A:A tetrads. Biopolymers, 93(10), 880â€“886. https://doi.org/10.1002/bip.21481",2,cd0536,False
+AGGTTAGGATTAAGGTTAGGA,1,"Sagi, J., Renciuk, D., Tomasko, M., & VorlÃ­ckovÃ¡, M. (2010). Quadruplexes of human telomere DNA analogs designed to contain G:A:G:A, G:G:A:A, and A:A:A:A tetrads. Biopolymers, 93(10), 880â€“886. https://doi.org/10.1002/bip.21481",2,cd0537,False
+AGGTTAGGGTTAGGGTTAGGA,1,"Sagi, J., Renciuk, D., Tomasko, M., & VorlÃ­ckovÃ¡, M. (2010). Quadruplexes of human telomere DNA analogs designed to contain G:A:G:A, G:G:A:A, and A:A:A:A tetrads. Biopolymers, 93(10), 880â€“886. https://doi.org/10.1002/bip.21481",2,cd0538,False
+GGGTTAGGATTAAGGTTAGG,1,"Sagi, J., Renciuk, D., Tomasko, M., & VorlÃ­ckovÃ¡, M. (2010). Quadruplexes of human telomere DNA analogs designed to contain G:A:G:A, G:G:A:A, and A:A:A:A tetrads. Biopolymers, 93(10), 880â€“886. https://doi.org/10.1002/bip.21481",2,cd0539,False
+GGGAGGGCAGAAGGCAGTGGGGATGTGGG,2,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0540,False
+GGGGCCAGGGTGGGGTGGGGTGGG,0,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0541,False
+GGGTGGAGGGGGAGGGAGTTGGGGGG,0,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0542,False
+GGGAATAACGGGAAGCTGGGTGCAGGG,2,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0543,False
+GGGAACTACTAGGGCTGGGAACAAGGGG,2,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0544,False
+GGGGAGGGTAGAAAAGGGGTGGGG,0,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0545,False
+GGGATTAGTGATGGGCATGGGATGGG,2,"Sahakyan, A. B., Chambers, V. S., Marsico, G., Santner, T., Di Antonio, M., & Balasubramanian, S. (2017). Machine learning model for sequence-driven DNA G-quadruplex formation.Â Scientific reports,Â 7(1), 14535.",3,cd0546,False
+AGGGTGGGGAGGGTGGGG,0,"Sharma, P., & Sweta Jha, N. (2022). Enhanced antioxidant and cytotoxic activity of ferrocenyl-substituted curcumin via stabilization of promoter c-MYC silencer element. Journal of Biomolecular Structure and Dynamics, 1-12.",3,cd0547,False
+TGGGGAGGGTGGGGAGGGTGGGGAGGG,0,"Sharma, P., & Sweta Jha, N. (2022). Enhanced antioxidant and cytotoxic activity of ferrocenyl-substituted curcumin via stabilization of promoter c-MYC silencer element. Journal of Biomolecular Structure and Dynamics, 1-12.",3,cd0548,False
+GGTGGAATCGGGGCCTAGAGCTCGGAATCGAGGGGGAGAAGAGGGGG,0,"Sjakste, T., Leonova, E., Petrovs, R., Trapina, I., RÃ¶der, M. S., & Sjakste, N. (2020). Tight DNA-protein complexes isolated from barley seedlings are rich in potential guanine quadruplex sequences. PeerJ, 8, e8569.",2,cd0549,False
+GGGGGGAGGGAGGAGAGAGAGAGAGAGGGAGAGGAGAGAGGGG,0,"Sjakste, T., Leonova, E., Petrovs, R., Trapina, I., RÃ¶der, M. S., & Sjakste, N. (2020). Tight DNA-protein complexes isolated from barley seedlings are rich in potential guanine quadruplex sequences. PeerJ, 8, e8569.",2,cd0550,False
+TAGGGGTTCTGCGGCGATGGGCGGGCTAGGGGCGGGGCGCGGGTGGGCTCT,0,"Stevens, A. J., & Kennedy, M. A. (2017). Structural analysis of G-quadruplex formation at the human MEST promoter. PLoS One, 12(1), e0169433.",3,cd0551,False
+GGGTTGGGCGGGATGGG,2,"Sun, H., Wu, H., Teng, Q., Liu, Y., Wang, H., & Wang, Z. G. (2022). Enzyme-mimicking materials from designed self-assembly of lysine-rich peptides and G-quadruplex DNA/hemin DNAzyme: charge effect of the key residues on the catalytic functions. Biomacromolecules, 23(8), 3469-3476.",3,cd0552,False
+GGGGCCCTCGGGGGTGGGGCAGCGCCTGGGGT,2,"Sun, H., Xiang, J., Shi, Y., Yang, Q., Guan, A., Li, Q., Yu, L., Shang, Q., Zhang, H., Tang, Y., & Xu, G. (2014). A newly identified G-quadruplex as a potential target regulating Bcl-2 expression.Â Biochimica et biophysica acta,Â 1840(10), 3052â€“3057. https://doi.org/10.1016/j.bbagen.2014.07.014",4,cd0553,False
+GCGGGAGGGCGCGCCAGCGGGGTCGGGC,2,"Tan, D. J., Winnerdy, F. R., Lim, K. W., & Phan, A. T. (2020). Coexistence of two quadruplexâ€“duplex hybrids in the PIM1 gene. Nucleic Acids Research, 48(19), 11162-11171.",3,cd0554,False
+TTGGGTGACCTAGGGGTAGGGTTAAGGGAG,2,"Tokan, V., Puterova, J., Lexa, M., & Kejnovsky, E. (2018). Quadruplex DNA in long terminal repeats in maize LTR retrotransposons inhibits the expression of a reporter gene in yeast. BMC genomics, 19(1), 1-11.",3,cd0555,False
+CTGGGCGGGGATGACGCGGGGTAGAGCAGGGCT,0,"Tokan, V., Puterova, J., Lexa, M., & Kejnovsky, E. (2018). Quadruplex DNA in long terminal repeats in maize LTR retrotransposons inhibits the expression of a reporter gene in yeast. BMC genomics, 19(1), 1-11.",3,cd0556,False
+CGGGGATATAGGGGGAACGCAGGGACGCGGGGC,0,"Tokan, V., Puterova, J., Lexa, M., & Kejnovsky, E. (2018). Quadruplex DNA in long terminal repeats in maize LTR retrotransposons inhibits the expression of a reporter gene in yeast. BMC genomics, 19(1), 1-11.",3,cd0557,False
+GGGTAGGGTAGGGTAGGG,1,"Tong, X., Ga, L., Eerdun, C., Zhao, R., & Ai, J. (2022). Simple Monovalent Metal Ion Logical Order to Regulate the Secondary Conformation of G-Quadruplex. ACS omega, 7(43), 39224-39233.",3,cd0558,False
+GTGGGTCATTGTGGGTGGGTGTGG,0,"Tong, X., Ga, L., Eerdun, C., Zhao, R., & Ai, J. (2022). Simple Monovalent Metal Ion Logical Order to Regulate the Secondary Conformation of G-Quadruplex. ACS omega, 7(43), 39224-39233.",2,cd0559,False
+GGGTAGGGCGGGTTGGG,0,"Tong, X., Ga, L., Eerdun, C., Zhao, R., & Ai, J. (2022). Simple Monovalent Metal Ion Logical Order to Regulate the Secondary Conformation of G-Quadruplex. ACS omega, 7(43), 39224-39233.",3,cd0560,False
+GGTTAGGTTAGGTTAGG,1,"Tong, X., Ga, L., Eerdun, C., Zhao, R., & Ai, J. (2022). Simple Monovalent Metal Ion Logical Order to Regulate the Secondary Conformation of G-Quadruplex. ACS omega, 7(43), 39224-39233.",2,cd0561,False
+GGGAGGGAGGGAGGG,0,"Tong, X., Ga, L., Eerdun, C., Zhao, R., & Ai, J. (2022). Simple Monovalent Metal Ion Logical Order to Regulate the Secondary Conformation of G-Quadruplex. ACS omega, 7(43), 39224-39233.",3,cd0562,False
+GGGTTAAGGGTTAAGGGTTTAGGG,2,"Tran, P. L. T., Mergny, J. L., & Alberti, P. (2011). Stability of telomeric G-quadruplexes. Nucleic acids research, 39(8), 3282-3294.",3,cd0563,False
+GGGTTAAGGGTTTAGGGTTAAGGG,2,"Tran, P. L. T., Mergny, J. L., & Alberti, P. (2011). Stability of telomeric G-quadruplexes. Nucleic acids research, 39(8), 3282-3294.",3,cd0564,False
+GGGTTTGGGGTTGGGGTTGGG,2,"Tran, P. L. T., Mergny, J. L., & Alberti, P. (2011). Stability of telomeric G-quadruplexes. Nucleic acids research, 39(8), 3282-3294.",3,cd0565,False
+GGGTTTGGGTTTGGGGTTGGG,2,"Tran, P. L. T., Mergny, J. L., & Alberti, P. (2011). Stability of telomeric G-quadruplexes. Nucleic acids research, 39(8), 3282-3294.",3,cd0566,False
+GGGGTTGGGGTTGGGTTTGGG,2,"Tran, P. L. T., Mergny, J. L., & Alberti, P. (2011). Stability of telomeric G-quadruplexes. Nucleic acids research, 39(8), 3282-3294.",3,cd0567,False
+TGGTTTTTGTGGTTTTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0568,False
+TGGTTTGTGGTTTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0569,False
+TGGTTTGTGGTTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0570,False
+TGGTGGTGGTGGTTGTGGTTGTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0571,False
+TGGTTTTTGTGGTTGTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0572,False
+TGGTTGTGGTTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0573,False
+TGGTAGTGGTTTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0574,False
+TGGTGGTGGTGGTTTTGGTGTTGGTGGT,1,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0575,False
+TGAGGGTGGTGAGGGTGGGTGTTGGT,0,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0576,False
+GGTGGGTTTTGGGTGGGTGTTGGT,2,"Truong, T. H. A., Winnerdy, F. R., & Phan, A. T. (2019). An Unprecedented Knotâ€like Gâ€Quadruplex Peripheral Motif. Angewandte Chemie International Edition, 58(39), 13834-13839.",2,cd0577,False
+GGGGCTGGGGCTGGGGCTGGGG,1,"Tsao, L. H., Shepardson-FungairinÌƒo, S., Murayama, H., Cecere, A., Wren, E., & NuÌnÌƒez, M. (2022). Assessing the Potential for DNA Quadruplex Formation in the Predatory Bacterium Bdellovibrio bacteriovorus. Biochemistry, 61(19), 2073-2087.",4,cd0578,False
+GGGTTTGGGTCAGGGGCAGGG,2,"Tsao, L. H., Shepardson-FungairinÌƒo, S., Murayama, H., Cecere, A., Wren, E., & NuÌnÌƒez, M. (2022). Assessing the Potential for DNA Quadruplex Formation in the Predatory Bacterium Bdellovibrio bacteriovorus. Biochemistry, 61(19), 2073-2087.",3,cd0579,False
+GGGTTCGGGGTTTAAGGGTGGGG,2,"Tsao, L. H., Shepardson-FungairinÌƒo, S., Murayama, H., Cecere, A., Wren, E., & NuÌnÌƒez, M. (2022). Assessing the Potential for DNA Quadruplex Formation in the Predatory Bacterium Bdellovibrio bacteriovorus. Biochemistry, 61(19), 2073-2087.",3,cd0580,False
+TGGGCCGTTGGGGGGTTGGGT,0,"Verma, S., Patidar, R. K., Tiwari, K., Tiwari, R., Baranwal, J., Velayutham, R., & Ranjan, N. (2022). Preferential Recognition of Human Telomeric G-Quadruplex DNA by a Red-Emissive Molecular Rotor. The Journal of Physical Chemistry B, 126(38), 7298-7309.",2,cd0581,False
+GGGGCGGGCGGGTTGGGG,0,"Verma, S., Patidar, R. K., Tiwari, K., Tiwari, R., Baranwal, J., Velayutham, R., & Ranjan, N. (2022). Preferential Recognition of Human Telomeric G-Quadruplex DNA by a Red-Emissive Molecular Rotor. The Journal of Physical Chemistry B, 126(38), 7298-7309.",3,cd0582,False
+GGGCGGGCGGCTCCGGGCGCGGG,1,"Verma, S., Patidar, R. K., Tiwari, K., Tiwari, R., Baranwal, J., Velayutham, R., & Ranjan, N. (2022). Preferential Recognition of Human Telomeric G-Quadruplex DNA by a Red-Emissive Molecular Rotor. The Journal of Physical Chemistry B, 126(38), 7298-7309.",3,cd0583,False
+ATGGTTGGGTGGGGGGCAAGA,0,"Verma, S., Patidar, R. K., Tiwari, K., Tiwari, R., Baranwal, J., Velayutham, R., & Ranjan, N. (2022). Preferential Recognition of Human Telomeric G-Quadruplex DNA by a Red-Emissive Molecular Rotor. The Journal of Physical Chemistry B, 126(38), 7298-7309.",2,cd0584,False
+TCTGGGAGGGAAGGGTAGGGTTA,0,"Vianney, Y. M., Purwanto, M. G. M., & Weisz, K. (2021). Gâ€Quadruplex Formation in a Putative Coding Region of White Spot Syndrome Virus: Structural and Thermodynamic Aspects. ChemBioChem, 22(11), 1932-1935.",3,cd0585,False
+TCTGGGAGGGAATGGGAGGGTTA,0,"Vianney, Y. M., Purwanto, M. G. M., & Weisz, K. (2021). Gâ€Quadruplex Formation in a Putative Coding Region of White Spot Syndrome Virus: Structural and Thermodynamic Aspects. ChemBioChem, 22(11), 1932-1935.",3,cd0586,False
+GGAGGCGGGGGGGGGGGGGCGGGGGCGGGGGCGGGGGAGGGGCGCGGC,0,"Viglasky, V. (2009). Platination of telomeric sequences and nuclease hypersensitive elements of human câ€myc and PDGFâ€A promoters and their ability to form Gâ€quadruplexes. The FEBS Journal, 276(2), 401-409.",5,cd0587,False
+GGTCGAGGCCAGGGCGGGG,1,"Vilar Compte, R., Evans, L., Kotar, A., Valentini, M., Filloux, A., Jamshidi, S., ... & Rahman, K. M. (2023). Identification and characterisation of G-quadruplex DNA-forming sequences in the Pseudomonas aeruginosa genome.",2,cd0588,False
+GGTACGGTGAAGGGGTGG,1,"Vilar Compte, R., Evans, L., Kotar, A., Valentini, M., Filloux, A., Jamshidi, S., ... & Rahman, K. M. (2023). Identification and characterisation of G-quadruplex DNA-forming sequences in the Pseudomonas aeruginosa genome.",2,cd0589,False
+GGATCGGGGCGTTGGCTATGG,1,"Vilar Compte, R., Evans, L., Kotar, A., Valentini, M., Filloux, A., Jamshidi, S., ... & Rahman, K. M. (2023). Identification and characterisation of G-quadruplex DNA-forming sequences in the Pseudomonas aeruginosa genome.",2,cd0590,False
+GGAGACAGGGGTATGGGGAGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0591,False
+GGCGACAGGGGTATGGGGAGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0592,False
+GGTGAATGGGGCAGTGGGGTGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0593,False
+GGGGGCCGTGGGGTGGGAGCTGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",3,cd0594,False
+GGGGACAGGGGTATGGTGAGGGG,2,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0595,False
+GGGGTGAGGTGGGGTGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0596,False
+GGGGTGAGATGGGGTGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0597,False
+GGGGACAGGGGTATGGGGAGGGG,2,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",4,cd0598,False
+GGGGACAGGTGTATGGGGAGGGG,2,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0599,False
+GGTGACAGGGGTATGGGGAGGGG,0,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0600,False
+GGGGACAGGGGTATGGGGAGGTG,2,"Vlasenok, M., Varizhuk, A., Kaluzhny, D., Smirnov, I., & Pozmogova, G. (2017). Data on secondary structures and ligand interactions of G-rich oligonucleotides that defy the classical formula for G4 motifs.Â Data in brief,Â 11, 258-265.",2,cd0601,False
+TTGGGTGGGTGGGTGGGTC,0,"Wang, J., Cheng, M., Chen, J., Ju, H., Monchaud, D., Mergny, J. L., & Zhou, J. (2020). An oxidatively damaged G-quadruplex/hemin DNAzyme. Chemical Communications, 56(12), 1839-1842.",3,cd0602,False
+TTGGGTGGGTGGGTGGGA,0,"Wang, J., Cheng, M., Chen, J., Ju, H., Monchaud, D., Mergny, J. L., & Zhou, J. (2020). An oxidatively damaged G-quadruplex/hemin DNAzyme. Chemical Communications, 56(12), 1839-1842.",3,cd0603,False
+GGGTGTGTGGGTGTGGTGTGTGGGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0604,False
+GGGTGTGGGTGTGGTGTGGTGTGGTGTGTGGTGTGTGGGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",2,cd0605,False
+GGGCAGGAGTGTCATCTAACCAGAGGGTCGCCAGGGCGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",2,cd0606,False
+GGGCCAGCAGGGATGTATTGGGCACAAGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0607,False
+GGGTGTGGGTGTGGTGTGGGTGTGGTGTGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0608,False
+GGGTGTGGTGTGTGTGTGTGTGTGGGTGTGGTGTGTGGGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",2,cd0609,False
+GGGTAGTGTGTGGGTGTGGGTGTGGTGTGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0610,False
+GGGTGTGGGTGTGGGTGTGGTGTGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0611,False
+GGGTGTGTGTGGGTGTGGGTGTGGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0612,False
+GGGTGTGGTGTGGGTGTGGGTGTGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0613,False
+GGGTGTGGTGTGGGTGTGGTGTGTGTGGGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0614,False
+GGGTGTGTGGGTGTGGGTGTGGTGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0615,False
+GGGTGTGGTGTGGGTGTGGGTGTGGTGTGGTGTGGTGTGTGGTGTGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",2,cd0616,False
+GGGTTGGATATGGGTAATTGGAGGGTAACGGTGGG,2,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0617,False
+GGGCTGGTGCTGAGCGTGTGCTTGTGCTTGTGCTTGGGCTTGGGCTTGGG,1,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",2,cd0618,False
+GGGTGTGGTGTGTGGGTGTGGGTGTGGTGTGTGGG,0,"Wang, L., Wang, Q. M., Wang, Y. R., Xi, X. G., & Hou, X. M. (2018). DNA-unwinding activity of Saccharomyces cerevisiae Pif1 is modulated by thermal stability, folding conformation, and loop lengths of G-quadruplex DNA. Journal of Biological Chemistry, 293(48), 18504-18513.",3,cd0619,False
+GGGGTTTTGGGGTTTTGGGGTTTTGGGG,1,"Wang, M. Q., Gao, J. J., Yu, Q. Q., & Liu, H. B. (2020). An amphiphilic BODIPY-based selective probe for parallel G4 DNA targeting via disaggregation-induced emission. New Journal of Chemistry, 44(32), 13557-13564.",4,cd0620,False
+TCGGGTTGCGGGGCAGGGCACGGGCG,1,"Wang, M. Q., Xu, J., Zhang, L., Liao, Y., Wei, H., Yin, Y. Y., ... & Zhang, Y. (2019). Tuning the selectivity of N-alkylated styrylquinolinium dyes for sensing of G-quadruplex DNA. Bioorganic & Medicinal Chemistry, 27(3), 552-559.",3,cd0621,False
+CGAGGGTGGGTAGGAGGGGACGCGGGGACT,0,"Wang, Q., Xu, X., Jiang, X., & Yin, F. (2022). Berberine regulates UCP1 expression by reshaping the conformation of quadruplex formed by the element of the UCP1 gene promoter: Berberine, a novel regulator of UCP-1. Acta Biochimica et Biophysica Sinica, 54(11), 1757.",3,cd0622,False
+TCCGGGGAGGTGGTAGGAGGTGGGAGAGGCGGGGCCT,0,"Wang, Y., Yan, T., Li, J., Wang, W., Wu, Q., Shi, J., ... & Sui, G. (2020). The SNAIL1 promoter contains G-quadruplex structures regulating its gene expression and DNA replication. Experimental Cell Research, 394(2), 112158.",2,cd0623,False
+TCCGGGGGGGTGGTGGGGGGTGGGAGGGGCGGGGCCT,0,"Wang, Y., Yan, T., Li, J., Wang, W., Wu, Q., Shi, J., ... & Sui, G. (2020). The SNAIL1 promoter contains G-quadruplex structures regulating its gene expression and DNA replication. Experimental Cell Research, 394(2), 112158.",4,cd0624,False
+GGGAGGGCGCTGGGAGGAGGG,2,"Wen, L. N., & Xie, M. X. (2013). Evidence of different G-quadruplex DNA binding with biogenic polyamines probed by electrospray ionization-quadrupole time of flight mass spectrometry, circular dichroism and atomic force microscopy. Biochimie, 95(6), 1185-1195.",3,cd0625,False
+GGGGTTTTTTGGGGTTTTTTGGGGTTTTTTGGGG,2,"Wong, W. C., Zhuang, J., Ng, S. L., New, L. L., Hiew, S., Guo, J., Yang, Z., & Li, T. (2010). Conformational organizations of G-quadruplexes composed of d(G(4)T(n))(3)G(4). Bioorganic & medicinal chemistry letters, 20(15), 4689â€“4692. https://doi.org/10.1016/j.bmcl.2010.05.005",4,cd0626,False
+GGGGTGGGGTGGGGTGGGG,0,"Wong, W. C., Zhuang, J., Ng, S. L., New, L. L., Hiew, S., Guo, J., Yang, Z., & Li, T. (2010). Conformational organizations of G-quadruplexes composed of d(G(4)T(n))(3)G(4). Bioorganic & medicinal chemistry letters, 20(15), 4689â€“4692. https://doi.org/10.1016/j.bmcl.2010.05.005",4,cd0627,False
+GGGGTTTGGGGTTTGGGGTTTGGGG,1,"Wong, W. C., Zhuang, J., Ng, S. L., New, L. L., Hiew, S., Guo, J., Yang, Z., & Li, T. (2010). Conformational organizations of G-quadruplexes composed of d(G(4)T(n))(3)G(4). Bioorganic & medicinal chemistry letters, 20(15), 4689â€“4692. https://doi.org/10.1016/j.bmcl.2010.05.005",4,cd0628,False
+GGGGTTTTTGGGGTTTTTGGGGTTTTTGGGG,2,"Wong, W. C., Zhuang, J., Ng, S. L., New, L. L., Hiew, S., Guo, J., Yang, Z., & Li, T. (2010). Conformational organizations of G-quadruplexes composed of d(G(4)T(n))(3)G(4). Bioorganic & medicinal chemistry letters, 20(15), 4689â€“4692. https://doi.org/10.1016/j.bmcl.2010.05.005",4,cd0629,False
+TAATGGGGTGGGGGCTGGGAA,0,"Xi, M., Li, Y., & Zhou, J. (2020). Exploration of the formation and structure characteristics of a miR-92a promoter G-quadruplex by ESI-MS and CD. Talanta, 211, 120708.",2,cd0630,False
+CAGGGCAGCGCGCGTGTGGGAAGGGTCGGAGGGAG,2,"Yan, J., Zhao, D., Dong, L., Pan, S., Hao, F., & Guan, Y. (2017). A novel G-quadruplex motif in the Human MET promoter region.Â Bioscience Reports,Â 37(6), BSR20171128.",3,cd0631,False
+CAGGGCAGCGCGCGTGTGGGAAGGGGCGGAGGGAG,2,"Yan, J., Zhao, D., Dong, L., Pan, S., Hao, F., & Guan, Y. (2017). A novel G-quadruplex motif in the Human MET promoter region.Â Bioscience Reports,Â 37(6), BSR20171128.",3,cd0632,False
+CAGGGCAGCGCGCGTGTGGGAAGGGGCGGATTGAG,2,"Yan, J., Zhao, D., Dong, L., Pan, S., Hao, F., & Guan, Y. (2017). A novel G-quadruplex motif in the Human MET promoter region.Â Bioscience Reports,Â 37(6), BSR20171128.",2,cd0633,False
+GGGGCGGGGCGGGGCGGGGG,0,"Yan, Y. Y., Tan, J. H., Lu, Y. J., Yan, S. C., Wong, K. Y., Li, D., ... & Huang, Z. S. (2013). G-Quadruplex conformational change driven by pH variation with potential application as a nanoswitch. Biochimica et Biophysica Acta (BBA)-General Subjects, 1830(10), 4935-4942.",4,cd0634,False
+GGGTTAGGGTTGGGTTAGGG,2,"Yan, Y. Y., Tan, J. H., Lu, Y. J., Yan, S. C., Wong, K. Y., Li, D., ... & Huang, Z. S. (2013). G-Quadruplex conformational change driven by pH variation with potential application as a nanoswitch. Biochimica et Biophysica Acta (BBA)-General Subjects, 1830(10), 4935-4942.",3,cd0635,False
+GGGTGGGTTGGGTTAGGG,0,"Yan, Y. Y., Tan, J. H., Lu, Y. J., Yan, S. C., Wong, K. Y., Li, D., ... & Huang, Z. S. (2013). G-Quadruplex conformational change driven by pH variation with potential application as a nanoswitch. Biochimica et Biophysica Acta (BBA)-General Subjects, 1830(10), 4935-4942.",3,cd0636,False
+AGGGGGTGGGAGGGGGCATGCAGATGCAGGGGGT,0,"Yang, M., Carter, S., Parmar, S., Bume, D. D., Calabrese, D. R., Liang, X., ... & Schneekloth Jr, J. S. (2021). Targeting a noncanonical, hairpin-containing G-quadruplex structure from the MYCN gene. Nucleic Acids Research, 49(14), 7856-7869.",3,cd0637,False
+CGGGGCGGGCCGGGTTCGGGG,0,"Yoshida, W., Terasaka, M., Laddachote, S., & Karube, I. (2018). Stabilization of G-quadruplex structure on vascular endothelial growth factor gene promoter depends on CpG methylation site and cation type. Biochimica et Biophysica Acta (BBA)-General Subjects, 1862(9), 1933-1937.",3,cd0638,False
+CGGGGCGGGCCTGGGGCGGGG,0,"Yoshida, W., Terasaka, M., Laddachote, S., & Karube, I. (2018). Stabilization of G-quadruplex structure on vascular endothelial growth factor gene promoter depends on CpG methylation site and cation type. Biochimica et Biophysica Acta (BBA)-General Subjects, 1862(9), 1933-1937.",3,cd0639,False
+CGGGGCGGGCCGGGGGCGGGG,0,"Yoshida, W., Terasaka, M., Laddachote, S., & Karube, I. (2018). Stabilization of G-quadruplex structure on vascular endothelial growth factor gene promoter depends on CpG methylation site and cation type. Biochimica et Biophysica Acta (BBA)-General Subjects, 1862(9), 1933-1937.",3,cd0640,False
+GGGCTTAGGGCTTAGGGCTTAGGG,1,"Yu, Q. Q., Gao, J. J., Lang, X. X., Li, H. Y., & Wang, M. Q. (2021). Microenvironmentâ€Sensitive Fluorescent Ligand Binds Ascaris Telomere Antiparallel Gâ€Quadruplex DNA with Blueâ€Shift and Enhanced Emission. ChemBioChem, 22(6), 1042-1048.",3,cd0641,False
+GGCTGGCTTAGGCTTAGG,1,"Yu, Q. Q., Gao, J. J., Lang, X. X., Li, H. Y., & Wang, M. Q. (2021). Microenvironmentâ€Sensitive Fluorescent Ligand Binds Ascaris Telomere Antiparallel Gâ€Quadruplex DNA with Blueâ€Shift and Enhanced Emission. ChemBioChem, 22(6), 1042-1048.",2,cd0642,False
+GGCTTAGGCTTAGGCTTAGG,1,"Yu, Q. Q., Gao, J. J., Lang, X. X., Li, H. Y., & Wang, M. Q. (2021). Microenvironmentâ€Sensitive Fluorescent Ligand Binds Ascaris Telomere Antiparallel Gâ€Quadruplex DNA with Blueâ€Shift and Enhanced Emission. ChemBioChem, 22(6), 1042-1048.",2,cd0643,False
+GGCTTAGGCTGGCTTAGG,1,"Yu, Q. Q., Gao, J. J., Lang, X. X., Li, H. Y., & Wang, M. Q. (2021). Microenvironmentâ€Sensitive Fluorescent Ligand Binds Ascaris Telomere Antiparallel Gâ€Quadruplex DNA with Blueâ€Shift and Enhanced Emission. ChemBioChem, 22(6), 1042-1048.",2,cd0644,False
+TCGGGTTGCGGGCGCAGGGCACGGGCG,1,"Yu, Q. Q., Gao, J. J., Lang, X. X., Li, H. Y., & Wang, M. Q. (2021). Microenvironmentâ€Sensitive Fluorescent Ligand Binds Ascaris Telomere Antiparallel Gâ€Quadruplex DNA with Blueâ€Shift and Enhanced Emission. ChemBioChem, 22(6), 1042-1048.",3,cd0645,False
+GGCTTAGGCTTAGGCTGG,1,"Yu, Q. Q., Gao, J. J., Lang, X. X., Li, H. Y., & Wang, M. Q. (2021). Microenvironmentâ€Sensitive Fluorescent Ligand Binds Ascaris Telomere Antiparallel Gâ€Quadruplex DNA with Blueâ€Shift and Enhanced Emission. ChemBioChem, 22(6), 1042-1048.",2,cd0646,False
+GGGTTAGGGTTAGGGTTAGGTTTATGGTTAGGGTTAGGGTTAGGG,1,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0647,False
+TTGTTAGGGTTAGGGTTAGGT,2,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0648,False
+TGGTTAGGGTTAGGGTTAGGT,1,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0649,False
+TTGTTAGGGTTAGGGTTAGGG,2,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0650,False
+TGGTTAGGGTTAGGGTTAGGG,1,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0651,False
+GGGTTAGGGTTAGGGTTAGTT,2,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0652,False
+GGGTTAGGGTTAGGGTTAGGT,1,"Zhang, X., Kou, X., Zhang, W., & Zhang, W. (2022). Identification of the new type of g-quadruplex with multiple vacant sites in human telomeric DNA. CCS Chemistry, 4(9), 3023-3035.",2,cd0653,False
+GGGGCGAAGGGGG,1,"Zheng, J., Du, Y., Wang, H., Peng, P., Shi, L., & Li, T. (2019). Ultrastable Bimolecular G-Quadruplexes Programmed DNA Nanoassemblies for Reconfigurable Biomimetic DNAzymes. ACS nano, 13(10), 11947â€“11954. https://doi.org/10.1021/acsnano.9b06029",2,cd0654,False
+GGGGCGCGAAGCGGGGG,1,"Zheng, J., Du, Y., Wang, H., Peng, P., Shi, L., & Li, T. (2019). Ultrastable Bimolecular G-Quadruplexes Programmed DNA Nanoassemblies for Reconfigurable Biomimetic DNAzymes. ACS nano, 13(10), 11947â€“11954. https://doi.org/10.1021/acsnano.9b06029",2,cd0655,False
+GGGGCGCGCGAAGCGCGGGGG,1,"Zheng, J., Du, Y., Wang, H., Peng, P., Shi, L., & Li, T. (2019). Ultrastable Bimolecular G-Quadruplexes Programmed DNA Nanoassemblies for Reconfigurable Biomimetic DNAzymes. ACS nano, 13(10), 11947â€“11954. https://doi.org/10.1021/acsnano.9b06029",2,cd0656,False
+TGGCCTGGGCGGGACTGGG,1,"Zuffo, M., Xie, X., & Granzhan, A. (2019). Strength in numbers: development of a fluorescence sensor array for secondary structures of DNA. Chemistryâ€“A European Journal, 25(7), 1812-1818.",2,cd0657,False
+CAGGGTTAAGGGTATACATTTAGGGGTTAGGGTT,2,"Zuffo, M., Xie, X., & Granzhan, A. (2019). Strength in numbers: development of a fluorescence sensor array for secondary structures of DNA. Chemistryâ€“A European Journal, 25(7), 1812-1818.",3,cd0658,False
+GGAATAGGGAAGGTTAGCAGG,1,"Zuffo, M., Xie, X., & Granzhan, A. (2019). Strength in numbers: development of a fluorescence sensor array for secondary structures of DNA. Chemistryâ€“A European Journal, 25(7), 1812-1818.",2,cd0659,False
+GGGGATGGCGATGGGGAGCAGG,2,"Zuffo, M., Xie, X., & Granzhan, A. (2019). Strength in numbers: development of a fluorescence sensor array for secondary structures of DNA. Chemistryâ€“A European Journal, 25(7), 1812-1818.",2,cd0660,False
+TGGGTGGGGTGGATGGATGGGT,0,PQS1 (In-house CD),2,cd0661,False
+TGGGTAGGGCTGATGTGGGGGT,0,PQS2 (In-house CD),2,cd0662,False
+GGGGTGGGTGCAGCGGTGGTGG,2,PQS3 (In-house CD),2,cd0663,False
+GGGGCGCAGTAATCAGAGGGGA,0,PQS4 (In-house CD),2,cd0664,False
+CGGGGGCTCCACTCTGGGGGCG,0,PQS5 (In-house CD),2,cd0665,False
+GTGGGGACTCCACCGGGGGGGA,0,PQS6 (In-house CD),2,cd0666,False
+CTGGGGCATACCTCGGGGGGCA,0,PQS7 (In-house CD),2,cd0667,False
+TGGGGAGCTCTTCCAGGGGGAA,0,PQS8 (In-house CD),2,cd0668,False
+TGGGGTGGGTGAGCTGGGGTGG,0,PQS9 (In-house CD),2,cd0669,False
+GGGTGGGGTAATGGGGAGGGAT,0,PQS10 (In-house CD),3,cd0670,False
+GAGGGTGGGGTCTGGGGGTGGG,0,PQS11 (In-house CD),3,cd0671,False
+TGGGGTGGCAGCTGTGGTGGGG,0,PQS12 (In-house CD),2,cd0672,False
+GGGTGAGGGAGAGGTGAGGGAA,0,PQS13 (In-house CD),2,cd0673,False
+CCGTCTCTGAAATGGGGGGGGG,0,PQS14 (In-house CD),2,cd0674,False
+GGGGGGGGGGGCCGCGCTCCTG,0,PQS15 (In-house CD),2,cd0675,False
+CATGGGGGGAACACACTGGGGT,0,PQS16 (In-house CD),2,cd0676,False
+GGGGGGACACCTCACGGGGGGT,0,PQS17 (In-house CD),2,cd0677,False
+TGAGGGTGGGCTGGGAGGGATT,0,PQS18 (In-house CD),3,cd0678,False
+CGAGGGGTTGGAGGGAGGGTAG,0,PQS19 (In-house CD),2,cd0679,False
+ATAGGGGTGATAGGTGGGGTAG,0,PQS20 (In-house CD),2,cd0680,False
+CGAGGGGAGGCTGGAGGAGGAG,0,PQS21 (In-house CD),2,cd0681,False
+CGAGGGAGGCTTGGGGGAGGAT,0,PQS22 (In-house CD),2,cd0682,False
+CTCGGGGGGGGGGGGGAAAAAA,0,PQS23 (In-house CD),2,cd0683,False
+ACCCGGGGGGGGGGGGGGAAAT,0,PQS24 (In-house CD),2,cd0684,False
+TTCCGGGGGGGGGGGGGGAAAT,0,PQS25 (In-house CD),2,cd0685,False
+CCCGGGGGGGGGGGGGGAAATC,0,PQS26 (In-house CD),2,cd0686,False
+TGGGAGGGTGCTGGGTGGGGAT,0,PQS27 (In-house CD),3,cd0687,False
+TGAGGGTAGGTGGTGGGGGTAG,0,PQS28 (In-house CD),2,cd0688,False
+CGAGGGAGTGAGGGTGGGGTAG,0,PQS29 (In-house CD),2,cd0689,False
+AGGGTGGAAGCTGGGAGGGTAA,0,PQS30 (In-house CD),2,cd0690,False
+GGTGGGGATGGTGGTGGGGAAT,0,PQS31 (In-house CD),2,cd0691,False
+TCCCCGGGGGGGGGGGGGGCAT,0,PQS32 (In-house CD),2,cd0692,False
+ACAGAGAGACCTGGGGGGGGAG,0,PQS33 (In-house CD),2,cd0693,False
+CCCGGGGGGGGGGGGGGGCCAC,0,PQS34 (In-house CD),3,cd0694,False
+CGGGGGGGGGGGGGGGGGGAAT,0,PQS35 (In-house CD),3,cd0695,False
+CGCGGGGCACCGGGCGGGGAAT,0,PQS36 (In-house CD),2,cd0696,False
+AGGGATGGGCTTGGGAGAGAGG,1,PQS37 (In-house CD),2,cd0697,False
+AGGGGTAGGGATGAGGGGATGG,0,PQS38 (In-house CD),2,cd0698,False
+GGGGTGGAGGTCAGGAGATGGG,2,PQS39 (In-house CD),2,cd0699,False
+TGGAAAGGGACTTTTTGGGGGA,0,PQS40 (In-house CD),2,cd0700,False
+GGATTTTTTTTTGTGGGGGGGG,0,PQS41 (In-house CD),2,cd0701,False
+AAGGGGGAACTTTTGGGGACCA,0,PQS42 (In-house CD),2,cd0702,False
+AATGGGCCTTTTCTGGGGGAGG,0,PQS43 (In-house CD),2,cd0703,False
+GGGGTGGAGGATGAGGGGAGGG,0,PQS44 (In-house CD),2,cd0704,False
+AGGGTGAGGAGTGGGGTAGGAG,2,PQS45 (In-house CD),2,cd0705,False
+AGGGTGAGGGGTGAGGGGAGGG,0,PQS46 (In-house CD),3,cd0706,False
+AGGGTGGGAGTTGGGGATGGGG,0,PQS47 (In-house CD),3,cd0707,False
+GGGGTTGGGAGCTAGGGTAGGG,2,PQS48 (In-house CD),3,cd0708,False
+TGCTGGGGACTCCAAAAGGGGG,0,PQS49 (In-house CD),2,cd0709,False
+AAGGGGAACAAATGGGGAATTA,0,PQS50 (In-house CD),2,cd0710,False
+GGGGAGCATTCCTTTGGGGGTA,0,PQS51 (In-house CD),2,cd0711,False
+GGAGGGGGCTCCTCTCAGGAGG,0,PQS52 (In-house CD),2,cd0712,False
+AAGGACTGCAATTTTGGGGGGG,0,PQS53 (In-house CD),2,cd0713,False
+AGGGTAGGGTCAGGGTCAGGGT,1,PQS54 (In-house CD),3,cd0714,False
+GGGGTAGGGTCAGGGTCAGGGT,2,PQS55 (In-house CD),3,cd0715,False
+GGGGTAGGGGTAGGGTCAGGGT,2,PQS56 (In-house CD),3,cd0716,False
+GGGATGGGGTCAGGGTCAGGGT,2,PQS57 (In-house CD),3,cd0717,False
+GGGGGCCACTGGGGGACACACA,0,PQS58 (In-house CD),2,cd0718,False
+GGGGAACAGGGGGCCTTTCAGT,0,PQS59 (In-house CD),2,cd0719,False
+GGGGCCCGGGGACCCTGGGGGC,2,PQS60 (In-house CD),2,cd0720,False
+GGGGGCGGGGCCGCGCTACTGA,0,PQS61 (In-house CD),2,cd0721,False
+GGGTGAGGGTTGGGGTTAGGGT,2,PQS62 (In-house CD),3,cd0722,False
+GGGTCAGGGTCAGGGTCAGGGT,1,PQS63 (In-house CD),3,cd0723,False
+GGGTCAGGGTCAGGGTCAGGGC,2,PQS64 (In-house CD),3,cd0724,False
+GGGGTAGGGTTAGGGTTAGGGT,2,PQS65 (In-house CD),3,cd0725,False
+GGGGTCAAAAAGCCGGGGCGGT,2,PQS66 (In-house CD),2,cd0726,False
+GGGAACTAATGGGGGTATCTGA,0,PQS67 (In-house CD),2,cd0727,False
+GGGTAGGGGTAGGGGTAGAGGT,2,PQS68 (In-house CD),2,cd0728,False
+GGGTGAGGAGGTGGAGGGAGGG,0,PQS69 (In-house CD),2,cd0729,False
+TGGGTGATGGGGTACGTGTGGG,0,PQS70 (In-house CD),2,cd0730,False
+GGGTGGGTAGCTGGGGATTGGG,2,PQS71 (In-house CD),3,cd0731,False
+AGGGGGAAGAAAAGACATCGGG,0,PQS72 (In-house CD),2,cd0732,False
+GGGAGACTCCATCTCGGGGGGG,0,PQS73 (In-house CD),2,cd0733,False
+GGGGGGGTTTTTTTCTTGGAAG,0,PQS74 (In-house CD),2,cd0734,False
+TGGGGCAATTATTTGTGGGGCA,0,PQS75 (In-house CD),2,cd0735,False
+GGGGTGGGAGTGAGGTAGTGGG,2,PQS76 (In-house CD),2,cd0736,False
+GGGTTGGGAGCTGGGGGAGGGA,2,PQS77 (In-house CD),3,cd0737,False
+GGGGCTGAGGGCAGGGGAGAGG,2,PQS78 (In-house CD),2,cd0738,False
+CAGGGGAAGAAAACCTGGGGGC,0,PQS79 (In-house CD),2,cd0739,False
+GGGGGAAAATGCAAAGGTTTGG,0,PQS80 (In-house CD),2,cd0740,False
+GGAATATCTCAAAGTGGGGGGG,0,PQS81 (In-house CD),2,cd0741,False
+AGAGAGGGGAAAATAGAGGGGA,0,PQS82 (In-house CD),2,cd0742,False
+GGGTGGAGGGTCAGGGTCAGGG,2,PQS83 (In-house CD),3,cd0743,False
+GGGTCTGGGAGCTGGGGCTGGG,2,PQS84 (In-house CD),3,cd0744,False
+GGGCTGAGCGGCTGGGGCTGGG,2,PQS85 (In-house CD),2,cd0745,False
+GGGTAGGGGCACTGGGTCAGGG,2,PQS86 (In-house CD),3,cd0746,False
+GGGGGAATAAAATGTAAAAGGG,0,PQS87 (In-house CD),2,cd0747,False
+GGGACTAAGAAAAAAAAGGGGG,0,PQS88 (In-house CD),2,cd0748,False
+GTGAAAAGGGAAAAAAAGGGGG,0,PQS89 (In-house CD),2,cd0749,False
+GGGGGAAAATACTGTTAACGGG,0,PQS90 (In-house CD),2,cd0750,False
+GGGGGTAAAAAAAAGAAGGGTG,0,PQS91 (In-house CD),2,cd0751,False
+GGGAGTAGGAGCTGGGGCTGGG,1,PQS92 (In-house CD),2,cd0752,False
+GGGTGTGGAGGCTGTGGAGGGG,2,PQS93 (In-house CD),2,cd0753,False
+GGGTGTGGGGGATGGGACTGGG,2,PQS94 (In-house CD),3,cd0754,False
+GTGAAAATGGGAAAAAAGGGGG,0,PQS95 (In-house CD),2,cd0755,False
+GGGGGAAAAAAAAGAGAGAGGG,0,PQS96 (In-house CD),2,cd0756,False
+GGGGGAAAAGGAAATCAATGGG,0,PQS97 (In-house CD),2,cd0757,False
+GGGGATAAAAACAGTCAAGGGG,0,PQS98 (In-house CD),2,cd0758,False
+GGGCTCAGGGGCTGGAGTCTGG,1,PQS99 (In-house CD),2,cd0759,False
+AAGGGTTAGGGTTAGGGTTAGG,1,PQS100 (In-house CD),2,cd0760,False
+GGGCCAGCAGGCTGGGGAGGGA,0,PQS101 (In-house CD),2,cd0761,False
+TGGGTGAGGCTTGGGGGACGGG,1,PQS102 (In-house CD),2,cd0762,False
+TGGTCTGGGGGTAAGGCTGGGG,1,PQS103 (In-house CD),2,cd0763,False
+AGCACCACGCGGGGGGGTAGGG,0,PQS104 (In-house CD),2,cd0764,False
+GTGTGAGGGGGTGGGGACTGCC,0,PQS105 (In-house CD),2,cd0765,False
+AGGGGCCGGGGCCGGGGCCGGG,2,PQS106 (In-house CD),3,cd0766,False
+GGCTTTGCAAAGAGGGGAGGGG,0,PQS107 (In-house CD),2,cd0767,False
+AGGAGGTGGGGGTAGGGTCAGG,2,PQS108 (In-house CD),2,cd0768,False
+AGGCTGAGATGGGGGGGCCAGG,0,PQS109 (In-house CD),2,cd0769,False
+AGAAGGGGGAAAAGGGGTTCCA,0,PQS110 (In-house CD),2,cd0770,False
+GAGCTAGCAGAAAGGGGAGGGG,0,PQS111 (In-house CD),2,cd0771,False
+AGGAATGGGGTTTCTTTTGGGG,0,PQS112 (In-house CD),2,cd0772,False
+AGGGTATGGATGGGGTTATGGG,2,PQS113 (In-house CD),2,cd0773,False
+GAGAGGTAGCGGGGTGGAAGGG,0,PQS114 (In-house CD),2,cd0774,False
+AGGAAAAACTCTGGGGGAAGGG,0,PQS115 (In-house CD),2,cd0775,False
+GGGTGTGGAGGATGTGGAGGGG,2,PQS116 (In-house CD),2,cd0776,False
+GGGTGTGGTGGAGGGGGTGGGG,0,PQS117 (In-house CD),2,cd0777,False
+GAGTGGAAAAGAGGGGGCCAGG,0,PQS118 (In-house CD),2,cd0778,False
+GAGCTGGGGTGGGGGAGCTCAC,0,PQS119 (In-house CD),2,cd0779,False
+GCGTCAGTAAACGGGGAAGGGG,0,PQS120 (In-house CD),2,cd0780,False
+GGGAAAAAGAGAGGGGGCTTGC,0,PQS121 (In-house CD),2,cd0781,False
+GGGTCTCCCGGCCGGGGTGGGG,0,PQS122 (In-house CD),2,cd0782,False
+AGGGTGAGGGCCTGGGGAGTGG,2,PQS123 (In-house CD),2,cd0783,False
+GGGTTTTTGTGGGGGGTTTTTG,0,PQS124 (In-house CD),2,cd0784,False
+GTTTCTGAATTTGGGGTTGGGG,0,PQS125 (In-house CD),2,cd0785,False
+GGGTTTGGGTTAGGGTTAGGGT,1,PQS126 (In-house CD),3,cd0786,False
+AGGCTGAGGCGGGGGGATCAGG,0,PQS127 (In-house CD),2,cd0787,False
+AGGACAAAGAGAGGGGGAATGG,0,PQS128 (In-house CD),2,cd0788,False
+TGTTTTGAAGAAAGGGGAGGGG,0,PQS129 (In-house CD),2,cd0789,False
+GGAGCAGGGGGCGGGGGCGGGG,0,PQS130 (In-house CD),2,cd0790,False
+GAGAAGGGGCAAGGGTACAGGG,0,PQS131 (In-house CD),2,cd0791,False
+GGGTGAGGGGGCTCTCCAGGGT,2,PQS132 (In-house CD),2,cd0792,False
+AGGAAAGGGACAGGGGGAAAGG,0,PQS133 (In-house CD),2,cd0793,False
+GGCTGTGCCTGGGGGCGAGGGG,2,PQS134 (In-house CD),2,cd0794,False
+AGGCTCAGGGGGTGGGGCCAGC,0,PQS135 (In-house CD),2,cd0795,False
+TGTTTTGAAAACGGGGGTGGGG,0,PQS136 (In-house CD),2,cd0796,False
+CAGACGTGGGGTGGGGACGGGG,0,PQS137 (In-house CD),2,cd0797,False
+GGGTTTTGGGGTTTCTAAGGGT,2,PQS138 (In-house CD),2,cd0798,False
+GGGACGTGGCGTGGGGGATATG,0,PQS139 (In-house CD),2,cd0799,False
+TGGAAGGGATTCTGGGGTTGGG,2,PQS140 (In-house CD),2,cd0800,False
+GGGACACCGGCCGGGGGCGGGG,2,PQS141 (In-house CD),2,cd0801,False
+GACATCGGGGGAAAGAAAGGGG,0,PQS142 (In-house CD),2,cd0802,False
+TAGGGTTAGGGTTTGGGTTAGG,1,PQS143 (In-house CD),2,cd0803,False
+GGGCCAGCATGTGGGGGAGGGT,0,PQS144 (In-house CD),2,cd0804,False
+GAGTCTGGGGGCCAGGCTGGGG,0,PQS145 (In-house CD),2,cd0805,False
+AGGCTGAGGGGGAAGAGCGGGC,0,PQS146 (In-house CD),2,cd0806,False
+AGGGTTAGGGTAAGGATAGGGG,1,PQS147 (In-house CD),2,cd0807,False
+GTGTTTGGGGGATGGGCAGGGG,2,PQS148 (In-house CD),2,cd0808,False
+GTGTCAGAAACCGGGGGTGGGG,0,PQS149 (In-house CD),2,cd0809,False
+GGGTGTGGGGGAAGGGATGGGA,2,PQS150 (In-house CD),3,cd0810,False
+AGGATTCAGGGCTGGGGATGGG,2,PQS151 (In-house CD),2,cd0811,False
+GGGTGAGGGTCGGGGTAAGGGG,2,PQS152 (In-house CD),3,cd0812,False
+GGGTGAGGGTTGGGGTAAGGGG,2,PQS153 (In-house CD),3,cd0813,False
+AGTTTTGGGTTAGGGTTAGGGG,2,PQS154 (In-house CD),2,cd0814,False
+GTCAGGGGGCGGAAGAAAAGGG,0,PQS155 (In-house CD),2,cd0815,False
+AGCGAAAAGGGGCGGGGACGGG,0,PQS156 (In-house CD),2,cd0816,False
+GGGTTAGGGTTAGGGTTTTAGG,1,PQS157 (In-house CD),2,cd0817,False
+GGTATGGGGTTTCTTTTTTGGG,2,PQS158 (In-house CD),2,cd0818,False
+CAGGGTTAGGGTTAGGGTTAGG,1,PQS159 (In-house CD),2,cd0819,False
+GGGTGGGGAGCGTGGGAAGGGG,0,PQS160 (In-house CD),3,cd0820,False
+GGGTTAGGGTTAGGGTTAGGGA,2,PQS161 (In-house CD),3,cd0821,False
+GGGTCTGGGGGAGTGGCAGGGG,2,PQS162 (In-house CD),2,cd0822,False
+GTGACTGCTGGTGGGAGGGGGC,0,PQS163 (In-house CD),2,cd0823,False
+GGCACATGAGAAAGGGAAGGGG,0,PQS164 (In-house CD),2,cd0824,False
+GGGCCTGGAAATGGGGCCGGGG,2,PQS165 (In-house CD),2,cd0825,False
+CAGAGGGTGGGGTAGGGCTGGG,0,PQS166 (In-house CD),3,cd0826,False
+GGTTTGGGGTTTCTTTTTGGGG,2,PQS167 (In-house CD),2,cd0827,False
+GGGACAACTACTGGGGGCAAGG,0,PQS168 (In-house CD),2,cd0828,False
+GGGCCTCCTGGAGGGGGTGGGG,0,PQS169 (In-house CD),2,cd0829,False
+GCCACAGGGGGGTCCTGTGGGG,0,PQS170 (In-house CD),2,cd0830,False
+AGGCTGTGGCGGGGGAGCTGGG,2,PQS171 (In-house CD),2,cd0831,False
+GAGTTTGGGGCAGGGGCTGGGG,2,PQS172 (In-house CD),2,cd0832,False
+GGGTTAGGGTTAGGGCTAGGGT,1,PQS173 (In-house CD),3,cd0833,False
+GGGGCAGGGGGGCTCTCTGAGC,2,PQS174 (In-house CD),2,cd0834,False
+AGGGTTAGGGTTGGGTTAGGGT,1,PQS175 (In-house CD),3,cd0835,False
+GGCTGCCCGGCACGGGGAGGGG,2,PQS176 (In-house CD),2,cd0836,False
+TGGGCTGGGGTAGGCGGAGGGG,1,PQS177 (In-house CD),2,cd0837,False
+GGGATGAGGGGGTGGTGCTTCC,0,PQS178 (In-house CD),2,cd0838,False
+AGGGCCACGGGGAGGGGCTGGG,2,PQS179 (In-house CD),3,cd0839,False
+GTTTTGGGGGAAAACGTAAGGG,2,PQS180 (In-house CD),2,cd0840,False
+CGCTCAGTAATCGGGGGTGGGG,0,PQS181 (In-house CD),2,cd0841,False
+GAAAAGGGGCGCGGGAAAACGG,0,PQS182 (In-house CD),2,cd0842,False
+AGGGTTTGGTTTTGGTTTGGGG,1,PQS183 (In-house CD),2,cd0843,False
+GGTATGGGGTTTCTTTTTGGGG,2,PQS184 (In-house CD),2,cd0844,False
+AGGTCCACCGTTGGGGGAGGGG,0,PQS185 (In-house CD),2,cd0845,False
+GGGGTTTCGTTTGGGTTTGGGT,2,PQS186 (In-house CD),2,cd0846,False
+AGGAAGGAGGGGCGGGGCTGGG,0,PQS187 (In-house CD),2,cd0847,False
+GTGCATGGGGGTTTTCCTGGGG,0,PQS188 (In-house CD),2,cd0848,False
+AGGCTTACTTATTGGGGCGGGG,0,PQS189 (In-house CD),2,cd0849,False
+AGGGATGGGACTGAGGGATGGG,2,PQS190 (In-house CD),3,cd0850,False
+GGGGTGGAGGTGAGGAGATGGG,0,PQS191 (In-house CD),2,cd0851,False
+GAGTAAGGGGGAAAGGTTGGGG,0,PQS192 (In-house CD),2,cd0852,False
+GCGTCAGGAGCCAGGGGTGGGG,2,PQS193 (In-house CD),2,cd0853,False
+GGGCGCCGCGCCGGGGGTGGGG,0,PQS194 (In-house CD),2,cd0854,False
+GGGACATCAGATTTGGGAGGGG,0,PQS195 (In-house CD),2,cd0855,False
+GCGAGAGGGGCAGGGGTTGGGG,0,PQS196 (In-house CD),2,cd0856,False
+GCGTGTGTTGGTGGGGCAGGGG,2,PQS197 (In-house CD),2,cd0857,False
+AGGTTAAGGTTAGGGTTAGGGG,1,PQS198 (In-house CD),2,cd0858,False
+TAGGGTTTGGGTTAGGGTTAGG,1,PQS199 (In-house CD),2,cd0859,False
+GCGTCTGGGGGATTGACTGGGG,0,PQS200 (In-house CD),2,cd0860,False
+AGGAAAAGGAAAGGGGAAGGGG,0,PQS201 (In-house CD),2,cd0861,False
+GGGTTGGGGGTTAAGGTTTGGA,1,PQS202 (In-house CD),2,cd0862,False
+GGGCCTGGTGCTGGGGGAGGGC,2,PQS203 (In-house CD),2,cd0863,False
+TCGTGGGGCGGGATGGGACAGG,0,PQS204 (In-house CD),2,cd0864,False
+GTCTGGGAGGGGATGGGCTTGC,0,PQS205 (In-house CD),2,cd0865,False
+AGGGTTAGGGTAGGGTTAGGGT,1,PQS206 (In-house CD),3,cd0866,False
+GTGTTTGGGGGTGAGGCTGGGG,0,PQS207 (In-house CD),2,cd0867,False
+GGGGAGGGGCCAAAACAAAGGG,0,PQS208 (In-house CD),2,cd0868,False
+GTCATCGTAAAAGGGGATGGGG,0,PQS209 (In-house CD),2,cd0869,False
+GGGTTTTGGGGGTTTTTTTTGG,2,PQS210 (In-house CD),2,cd0870,False
+CGGGAAGTGCAAGGGGTCGGGG,2,PQS211 (In-house CD),2,cd0871,False
+GGGTGAGGGTTGGGGTTAGGGG,2,PQS212 (In-house CD),3,cd0872,False
+GGGACAGGCCGGTGGGCTGGGG,2,PQS213 (In-house CD),2,cd0873,False
+GGACCTCGCGCGGGGGGCGGGA,0,PQS214 (In-house CD),2,cd0874,False
+AGGGTGAGGCTGGGGGTAGGGG,2,PQS215 (In-house CD),2,cd0875,False
+AGGGAGTGGATAGGGGTAGGGG,2,PQS216 (In-house CD),2,cd0876,False
+AGGAAGGAGGGATGGAGCTGGG,0,PQS217 (In-house CD),2,cd0877,False
+GGGATTAAGAGGGGCGCCAGGG,2,PQS218 (In-house CD),2,cd0878,False
+TGGTTTGGGGGCTCTTTTTGGG,2,PQS219 (In-house CD),2,cd0879,False
+GGTAAAAGGGGAGAAAGAAGGG,2,PQS220 (In-house CD),2,cd0880,False
+GGGTCGGAGGCGAGGGGAGGGA,2,PQS221 (In-house CD),2,cd0881,False
+GGGTCCGGGGGCGACCGAGGGG,2,PQS222 (In-house CD),2,cd0882,False
+AGGATGTGGGGGTGGAGCTTAG,0,PQS223 (In-house CD),2,cd0883,False
+GTGACTGGGGAAAAGAAAGGGG,0,PQS224 (In-house CD),2,cd0884,False
+GGGAACAGAAGGTGGGGTTAAG,0,PQS225 (In-house CD),2,cd0885,False
+GACTTGGGGGAAAAGACAGGGG,0,PQS226 (In-house CD),2,cd0886,False
+GAGATAAAAAGCGGGGGCTGGG,0,PQS227 (In-house CD),2,cd0887,False
+GTTTTTTGGGGGGGTTTTTTGG,0,PQS228 (In-house CD),2,cd0888,False
+GTGTTTGGGGGTGGGGCTGGGG,0,PQS229 (In-house CD),2,cd0889,False
+GGCACACCCCGGGGGGGGGGGG,0,PQS230 (In-house CD),2,cd0890,False
+AGCATGGGGAGGGGGATCTCAT,0,PQS231 (In-house CD),2,cd0891,False
+TAGGGTTAGGGTTAGGCTTAGG,1,PQS232 (In-house CD),2,cd0892,False
+CAGGGTTAGAGTTAGGGTTAGG,1,PQS233 (In-house CD),2,cd0893,False
+CAGGGTCAGGGTTAGGGTCAGG,1,PQS234 (In-house CD),2,cd0894,False
+TAGGCTTAGGGTTAGGGTTAGG,1,PQS235 (In-house CD),2,cd0895,False
+AAGGGTTAGGGTTAGGGTTAGT,2,PQS236 (In-house CD),2,cd0896,False
+AGGGTTAGGGTTGGGCTAGGGT,1,PQS237 (In-house CD),3,cd0897,False
+GAGGGTTAGGCTTAGGGTTAGG,1,PQS238 (In-house CD),2,cd0898,False
+CAGGGTCAGGGTTAGGGTTAGG,1,PQS239 (In-house CD),2,cd0899,False
+CAGGGTTTGGGAAAGGGATAGG,1,PQS240 (In-house CD),2,cd0900,False
+AGGGTTGGGTTTTTGAGTCAGG,1,PQS241 (In-house CD),2,cd0901,False
+TGGGCTTGGGTATTGAGTTAGG,1,PQS242 (In-house CD),2,cd0902,False
+AGTTTTGGGGTATGGACTCAGG,2,PQS243 (In-house CD),2,cd0903,False
+TGGTTAGGGTTTTAGGGTTAGG,1,PQS244 (In-house CD),2,cd0904,False
+TTGGTTTTGGTTTTGGGTTTGG,1,PQS245 (In-house CD),2,cd0905,False
+ACGCAAGCCTACGGGCGGGGGT,0,PQS246 (In-house CD),2,cd0906,False
+GCAGAGACGGGAGGGGCAGAGC,0,PQS247 (In-house CD),2,cd0907,False
+ACGGGAGGGGCAGAGCCGCAGG,0,PQS248 (In-house CD),2,cd0908,False
+GAGAAGGGGAGAAGAGGAAAGT,0,PQS249 (In-house CD),2,cd0909,False
+AGGGAAAAGGCTGAGTGAGGGT,0,PQS250 (In-house CD),2,cd0910,False
+TACGGTTAGGGTTAGGGTTAGG,1,PQS251 (In-house CD),2,cd0911,False
+TTGGGTTAGGGTTAGGGTTAGG,1,PQS252 (In-house CD),2,cd0912,False
+TAGGGTTAGGTATAGGGTTAGG,1,PQS253 (In-house CD),2,cd0913,False
+TCAGGTTAGGGTTAGGGTTAGG,1,PQS254 (In-house CD),2,cd0914,False
+TAGGGTTAGAGTTAGGGTTAGG,1,PQS255 (In-house CD),2,cd0915,False
+TAGGGTTAGGGTTAGGGTCAGA,2,PQS256 (In-house CD),2,cd0916,False
+TGGTGATGGGCATAGGGTCAGG,1,PQS257 (In-house CD),2,cd0917,False
+AGGGGGAGGGGATGGAGAGAGG,0,PQS258 (In-house CD),2,cd0918,False
+TGGGAGAGGGAAGGGAGAGAGG,0,PQS259 (In-house CD),2,cd0919,False
+AGGGAAAGGGGAAGGGGAGGAA,0,PQS260 (In-house CD),2,cd0920,False
+AAGGGGATGGGAAGGAGAGAGG,0,PQS261 (In-house CD),2,cd0921,False
+AGGGTAAGGGGAAGGGAAGGAA,2,PQS262 (In-house CD),2,cd0922,False
+AGGGGCAGGGGAAGGTGAGTGG,2,PQS263 (In-house CD),2,cd0923,False
+CAGGGGAAGGGAAGGTGCGAGG,2,PQS264 (In-house CD),2,cd0924,False
+GAGGGTTAGGGTTAGGGTTAGG,1,PQS265 (In-house CD),2,cd0925,False
+TAGGGTTCGGGTTAGGGTTAGG,1,PQS266 (In-house CD),2,cd0926,False
+TAGGGTTGGCGTTAGGGTTAGG,1,PQS267 (In-house CD),2,cd0927,False
+TGGGGTTAGGGTTAGGGTTAGG,1,PQS268 (In-house CD),2,cd0928,False
+GTGGGTTAGGGTTAGGGTTAGG,1,PQS269 (In-house CD),2,cd0929,False
+TAGGGTTAGGCTTAGGGTTAGG,1,PQS270 (In-house CD),2,cd0930,False
+TAGGGTTAGGGTTAGAGTTAGG,2,PQS271 (In-house CD),2,cd0931,False
+TAGGGTTAGGGTTAGTGTTAGG,1,PQS272 (In-house CD),2,cd0932,False
+TAGGGTTGGGGTTAGGGTTAGG,1,PQS273 (In-house CD),2,cd0933,False
+CAGGGTTAGGGTTAAGGTTAGG,1,PQS274 (In-house CD),2,cd0934,False
+ATGGGTTAGGGTTAGGGTTAGG,1,PQS275 (In-house CD),2,cd0935,False
+AGGGTTAGGGTTAAGGTTAGGT,1,PQS276 (In-house CD),2,cd0936,False
+TAGGGCTTGGGTTAGGGTTAGG,1,PQS277 (In-house CD),2,cd0937,False
+TAGGGTTAGGGTTCGGGTTAGG,1,PQS278 (In-house CD),2,cd0938,False
+CTGGGTTAGGTTTAGGGTTAGG,1,PQS279 (In-house CD),2,cd0939,False
+TAGGGTTACGGTTAGGGTTAGG,1,PQS280 (In-house CD),2,cd0940,False
+TAGGGTTAGGGTGAGGGTTAGG,1,PQS281 (In-house CD),2,cd0941,False
+AGGGTTAGGATTAGGGTTAGGA,1,PQS282 (In-house CD),2,cd0942,False
+TGAGGTTAGGGTTAGGGTTAGG,1,PQS283 (In-house CD),2,cd0943,False
+TTGGGTTGGGTTTAGGGTTAGG,1,PQS284 (In-house CD),2,cd0944,False
+AGGGTTAGGTTTTAGGGTTAGG,1,PQS285 (In-house CD),2,cd0945,False
+AGGGTTAGGATTAGGGTTAGGT,1,PQS286 (In-house CD),2,cd0946,False
+TGGCGTTAGGGTTAGGGTTAGG,1,PQS287 (In-house CD),2,cd0947,False
+GAGGGTTAGGGCTAGGGTTAGG,1,PQS288 (In-house CD),2,cd0948,False
+AGGGTTAGGCTTAGGGTTAGGA,1,PQS289 (In-house CD),2,cd0949,False
+TAGGGTGAGGGTTAGGGTTAGG,1,PQS290 (In-house CD),2,cd0950,False
+TGGGGTTAGGTTTAGGGTTAGG,1,PQS291 (In-house CD),2,cd0951,False
+TGGGGTTGGGATTAGGGTTAGG,1,PQS292 (In-house CD),2,cd0952,False
+GAGGGTTGGGGTTAGGGTTAGG,1,PQS293 (In-house CD),2,cd0953,False
+TAGGGTTAGGGCTTGGGTTAGG,1,PQS294 (In-house CD),2,cd0954,False
+TAGGGTTAAGGTTAGGGTTAGG,1,PQS295 (In-house CD),2,cd0955,False
+TAGGGTTAGGGTTAGGATTAGG,1,PQS296 (In-house CD),2,cd0956,False
+AGGGCTAGGTCTAGGGGTTGGG,1,PQS297 (In-house CD),2,cd0957,False
+CAGAGTTAGGGTTAGGGATAGG,1,PQS298 (In-house CD),2,cd0958,False
+AAGGGATAGGGTTAGGCATAGG,1,PQS299 (In-house CD),2,cd0959,False
+TCTGGCTAGGGCTAGGGTTAGG,1,PQS300 (In-house CD),2,cd0960,False
+TAGGGTTAGGGATAGGGACAGG,1,PQS301 (In-house CD),2,cd0961,False
+CTGGGTTAGGGTTAGCATTAGG,2,PQS302 (In-house CD),2,cd0962,False
+TAGGCTAGGATAGTGGGTTAGG,1,PQS303 (In-house CD),2,cd0963,False
+AGGGTTAGGTCAAAGGGTTGGA,1,PQS304 (In-house CD),2,cd0964,False
+TTTGGTTTGGGTTTGGGTTTGG,1,PQS305 (In-house CD),2,cd0965,False
+TAGGGTTAGGGTTAGGGCCAGG,1,PQS306 (In-house CD),2,cd0966,False
+TGGGTTTGGGTTTTGTGCTAGG,1,PQS307 (In-house CD),2,cd0967,False
+TTGGTTTAGGGAATGGGTTTGG,1,PQS308 (In-house CD),2,cd0968,False
+TTTGGTTAGGGATTTGGATAGG,1,PQS309 (In-house CD),2,cd0969,False
+TGGGTTGGGCCAATGGGTCAGG,1,PQS310 (In-house CD),2,cd0970,False
+TGGGCTGGGGCTTTGGATAAGG,1,PQS311 (In-house CD),2,cd0971,False
+GCGGGATGGTGTTTGGGTTAGG,1,PQS312 (In-house CD),2,cd0972,False
+CAGGGTGAGGGTAAGGGTCAAG,0,PQS313 (In-house CD),2,cd0973,False
+TAAGGTTAGGGTTAGGATCAGG,1,PQS314 (In-house CD),2,cd0974,False
+TAGAGTTAGGGTTAGGGTAAGG,2,PQS315 (In-house CD),2,cd0975,False
+ATGGCTTGGGCTTAGGGTAAGG,1,PQS316 (In-house CD),2,cd0976,False
+TGGGCTTGGGCATTGGGATTGT,1,PQS317 (In-house CD),2,cd0977,False
+TGGGTTTGGGTTTGGTTTTGGT,1,PQS318 (In-house CD),2,cd0978,False
+TGGGGTTTGGCCTAGGCTTTGG,1,PQS319 (In-house CD),2,cd0979,False
+TAGGGTTAGGGTTAGGGTTTGC,2,PQS320 (In-house CD),2,cd0980,False
+CAGTGTTTGGTTTAGGGGTAGG,1,PQS321 (In-house CD),2,cd0981,False
+TGGTTTAGGTTATGGGCTTGGG,1,PQS322 (In-house CD),2,cd0982,False
+TTGGCTAAGGGATAGGGATAGG,1,PQS323 (In-house CD),2,cd0983,False
+GTGGGCCTGGGTTAGGGTTAGG,1,PQS324 (In-house CD),2,cd0984,False
+GAGGGTGGGTTTTTGGCTTAGG,1,PQS325 (In-house CD),2,cd0985,False
+TGGGTTGGGTTTTTGTTTTGGT,0,PQS326 (In-house CD),2,cd0986,False
+CGCAGTGGGGCTTAGGCTCTGG,2,PQS327 (In-house CD),2,cd0987,False
+TAGGGACAGGCCAAGGGTTAGG,1,PQS328 (In-house CD),2,cd0988,False
+TGGGGTTGGTTAAATTATTAGG,0,PQS329 (In-house CD),2,cd0989,False
+TATGTAGAGGGTTAGGGACAGG,0,PQS330 (In-house CD),2,cd0990,False
+CAGGCAAGGGGAAAGGCTTTGG,1,PQS331 (In-house CD),2,cd0991,False
+GGGGCCGGGGCTGGGGCTGGGG,2,PQS332 (In-house CD),4,cd0992,False
+TAAGGAAAGGGAAAGGGTTAGG,1,PQS333 (In-house CD),2,cd0993,False
+AGGGCAAGGGCAAAGGCAAAGG,1,PQS334 (In-house CD),2,cd0994,False
+TGGGGTTGGTGAAATAGACAGG,0,PQS335 (In-house CD),2,cd0995,False
+AGGGGTAGGCTTTTTTTTTAGG,1,PQS336 (In-house CD),2,cd0996,False
+TAGGGTTGGGGAAATGCATATG,0,PQS337 (In-house CD),2,cd0997,False
+TGGGTATGGGCTTTCTTTTTGG,1,PQS338 (In-house CD),2,cd0998,False
+TGGGGTTTGGGATACACACAGG,0,PQS339 (In-house CD),2,cd0999,False
+TGGGGTCCTCTTTAGGGTTTGG,0,PQS340 (In-house CD),2,cd1000,False
+GGGGCCGGGGCTGGGGCCGGGG,1,PQS341 (In-house CD),4,cd1001,False
+GGGGCCGGGGCCGGGGCTGGGG,2,PQS342 (In-house CD),4,cd1002,False
+GGGGCCGGGGCCGGGGCCGGCG,2,PQS343 (In-house CD),2,cd1003,False
+GGGGCCGGGGCCGGGGCCGCGG,2,PQS344 (In-house CD),2,cd1004,False

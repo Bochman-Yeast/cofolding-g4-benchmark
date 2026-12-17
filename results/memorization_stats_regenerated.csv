@@ -1,0 +1,319 @@
+quantity,value,dataset
+acc_pre,51/70,all70pre_49post
+acc_post,26/49,all70pre_49post
+fisher_P_all,0.03264016877939406,all70pre_49post
+nonparallel_pre,11/30,all70pre_49post
+nonparallel_post,2/25,all70pre_49post
+fisher_P_nonparallel,0.02345784410876746,all70pre_49post
+median_max_id_query_pre,0.949874686716792,all70pre_49post
+median_max_id_query_post,0.782608695652174,all70pre_49post
+median_max_id_short_pre,1.0,all70pre_49post
+median_max_id_short_post,0.9166666666666666,all70pre_49post
+n_post_id_query>=0.90,3,all70pre_49post
+n_pre_id_query>=0.90,44,all70pre_49post
+acc_pre_idq<0.90,20/26,all70pre_49post
+acc_post_idq<0.90,24/46,all70pre_49post
+fisher_P_idq<0.90,0.0468266808170576,all70pre_49post
+all: correct~post | OR_post,0.421142369991475,all70pre_49post
+all: correct~post | lo95,0.1950738321984313,all70pre_49post
+all: correct~post | hi95,0.9091988084881774,all70pre_49post
+all: correct~post | p,0.027637534818114814,all70pre_49post
+all: correct~post | n,119,all70pre_49post
+all: correct~post+max_id_query | OR_post,0.4562804231733488,all70pre_49post
+all: correct~post+max_id_query | lo95,0.18176303409792494,all70pre_49post
+all: correct~post+max_id_query | hi95,1.1454024499782878,all70pre_49post
+all: correct~post+max_id_query | p,0.09474602729759303,all70pre_49post
+all: correct~post+max_id_query | n,119,all70pre_49post
+all: correct~post+max_id_short | OR_post,0.4532259277080087,all70pre_49post
+all: correct~post+max_id_short | lo95,0.19623152506288707,all70pre_49post
+all: correct~post+max_id_short | hi95,1.0467927693114314,all70pre_49post
+all: correct~post+max_id_short | p,0.06389811450824535,all70pre_49post
+all: correct~post+max_id_short | n,119,all70pre_49post
+nonparallel: correct~post | OR_post,0.150197628458498,all70pre_49post
+nonparallel: correct~post | lo95,0.02958904944640442,all70pre_49post
+nonparallel: correct~post | hi95,0.7624215044629745,all70pre_49post
+nonparallel: correct~post | p,0.02218268118961586,all70pre_49post
+nonparallel: correct~post | n,55,all70pre_49post
+nonparallel: correct~post+max_id_query | OR_post,0.13045628192030131,all70pre_49post
+nonparallel: correct~post+max_id_query | lo95,0.019109596825443918,all70pre_49post
+nonparallel: correct~post+max_id_query | hi95,0.8905913425556421,all70pre_49post
+nonparallel: correct~post+max_id_query | p,0.03769156992997042,all70pre_49post
+nonparallel: correct~post+max_id_query | n,55,all70pre_49post
+nonparallel: correct~post+max_id_short | OR_post,0.15958076684109693,all70pre_49post
+nonparallel: correct~post+max_id_short | lo95,0.03004795853693372,all70pre_49post
+nonparallel: correct~post+max_id_short | hi95,0.8475125228321498,all70pre_49post
+nonparallel: correct~post+max_id_short | p,0.031226897529737088,all70pre_49post
+nonparallel: correct~post+max_id_short | n,55,all70pre_49post
+spearman_max_id_query_vs_correct_pre_nonparallel,-0.20845871166380492,all70pre_49post
+spearman_P_max_id_query_pre_nonparallel,0.26896073154714933,all70pre_49post
+spearman_max_id_query_vs_correct_all,0.091285226843905,all70pre_49post
+spearman_max_id_short_vs_correct_pre_nonparallel,-0.11548540362681639,all70pre_49post
+spearman_P_max_id_short_pre_nonparallel,0.5433858795191627,all70pre_49post
+spearman_max_id_short_vs_correct_all,0.13250136096978551,all70pre_49post
+"match[max_id_query,cal=0.02] | n_pairs",20,all70pre_49post
+"match[max_id_query,cal=0.02] | acc_pre",0.8,all70pre_49post
+"match[max_id_query,cal=0.02] | acc_post",0.65,all70pre_49post
+"match[max_id_query,cal=0.02] | acc_diff",0.15,all70pre_49post
+"match[max_id_query,cal=0.02] | pre_only_correct",4,all70pre_49post
+"match[max_id_query,cal=0.02] | post_only_correct",1,all70pre_49post
+"match[max_id_query,cal=0.02] | mcnemar_exact_P",0.375,all70pre_49post
+"match[max_id_query,cal=0.02] | boot_lo",-0.05,all70pre_49post
+"match[max_id_query,cal=0.02] | boot_hi",0.35,all70pre_49post
+"match[max_id_query,cal=0.05] | n_pairs",27,all70pre_49post
+"match[max_id_query,cal=0.05] | acc_pre",0.8148148148148148,all70pre_49post
+"match[max_id_query,cal=0.05] | acc_post",0.6666666666666666,all70pre_49post
+"match[max_id_query,cal=0.05] | acc_diff",0.14814814814814814,all70pre_49post
+"match[max_id_query,cal=0.05] | pre_only_correct",5,all70pre_49post
+"match[max_id_query,cal=0.05] | post_only_correct",1,all70pre_49post
+"match[max_id_query,cal=0.05] | mcnemar_exact_P",0.21875,all70pre_49post
+"match[max_id_query,cal=0.05] | boot_lo",0.0,all70pre_49post
+"match[max_id_query,cal=0.05] | boot_hi",0.3333333333333333,all70pre_49post
+"match[max_id_query,cal=0.1] | n_pairs",31,all70pre_49post
+"match[max_id_query,cal=0.1] | acc_pre",0.7419354838709677,all70pre_49post
+"match[max_id_query,cal=0.1] | acc_post",0.6129032258064516,all70pre_49post
+"match[max_id_query,cal=0.1] | acc_diff",0.12903225806451613,all70pre_49post
+"match[max_id_query,cal=0.1] | pre_only_correct",6,all70pre_49post
+"match[max_id_query,cal=0.1] | post_only_correct",2,all70pre_49post
+"match[max_id_query,cal=0.1] | mcnemar_exact_P",0.2890625,all70pre_49post
+"match[max_id_query,cal=0.1] | boot_lo",-0.03225806451612903,all70pre_49post
+"match[max_id_query,cal=0.1] | boot_hi",0.2903225806451613,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | n_pairs",21,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | acc_pre",0.8095238095238095,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | acc_post",0.6666666666666666,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | acc_diff",0.14285714285714285,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | pre_only_correct",4,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | post_only_correct",1,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | mcnemar_exact_P",0.375,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | boot_lo",-0.047619047619047616,all70pre_49post
+"matchOpt[max_id_query,cal=0.02] | boot_hi",0.3333333333333333,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | n_pairs",29,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | acc_pre",0.7586206896551724,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | acc_post",0.6551724137931034,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | acc_diff",0.10344827586206896,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | pre_only_correct",4,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | post_only_correct",1,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | mcnemar_exact_P",0.375,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | boot_lo",-0.034482758620689655,all70pre_49post
+"matchOpt[max_id_query,cal=0.05] | boot_hi",0.2413793103448276,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | n_pairs",38,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | acc_pre",0.7631578947368421,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | acc_post",0.6052631578947368,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | acc_diff",0.15789473684210525,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | pre_only_correct",7,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | post_only_correct",1,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | mcnemar_exact_P",0.0703125,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | boot_lo",0.02631578947368421,all70pre_49post
+"matchOpt[max_id_query,cal=0.1] | boot_hi",0.2894736842105263,all70pre_49post
+"match[max_id_short,cal=0.02] | n_pairs",28,all70pre_49post
+"match[max_id_short,cal=0.02] | acc_pre",0.6785714285714286,all70pre_49post
+"match[max_id_short,cal=0.02] | acc_post",0.5714285714285714,all70pre_49post
+"match[max_id_short,cal=0.02] | acc_diff",0.10714285714285714,all70pre_49post
+"match[max_id_short,cal=0.02] | pre_only_correct",4,all70pre_49post
+"match[max_id_short,cal=0.02] | post_only_correct",1,all70pre_49post
+"match[max_id_short,cal=0.02] | mcnemar_exact_P",0.375,all70pre_49post
+"match[max_id_short,cal=0.02] | boot_lo",-0.03571428571428571,all70pre_49post
+"match[max_id_short,cal=0.02] | boot_hi",0.25,all70pre_49post
+"match[max_id_short,cal=0.05] | n_pairs",33,all70pre_49post
+"match[max_id_short,cal=0.05] | acc_pre",0.6666666666666666,all70pre_49post
+"match[max_id_short,cal=0.05] | acc_post",0.5757575757575758,all70pre_49post
+"match[max_id_short,cal=0.05] | acc_diff",0.09090909090909091,all70pre_49post
+"match[max_id_short,cal=0.05] | pre_only_correct",4,all70pre_49post
+"match[max_id_short,cal=0.05] | post_only_correct",1,all70pre_49post
+"match[max_id_short,cal=0.05] | mcnemar_exact_P",0.375,all70pre_49post
+"match[max_id_short,cal=0.05] | boot_lo",-0.030303030303030304,all70pre_49post
+"match[max_id_short,cal=0.05] | boot_hi",0.21287878787877687,all70pre_49post
+"match[max_id_short,cal=0.1] | n_pairs",42,all70pre_49post
+"match[max_id_short,cal=0.1] | acc_pre",0.6904761904761905,all70pre_49post
+"match[max_id_short,cal=0.1] | acc_post",0.5238095238095238,all70pre_49post
+"match[max_id_short,cal=0.1] | acc_diff",0.16666666666666666,all70pre_49post
+"match[max_id_short,cal=0.1] | pre_only_correct",8,all70pre_49post
+"match[max_id_short,cal=0.1] | post_only_correct",1,all70pre_49post
+"match[max_id_short,cal=0.1] | mcnemar_exact_P",0.0390625,all70pre_49post
+"match[max_id_short,cal=0.1] | boot_lo",0.047619047619047616,all70pre_49post
+"match[max_id_short,cal=0.1] | boot_hi",0.30952380952380953,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | n_pairs",28,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | acc_pre",0.6785714285714286,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | acc_post",0.5714285714285714,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | acc_diff",0.10714285714285714,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | pre_only_correct",4,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | post_only_correct",1,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | mcnemar_exact_P",0.375,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | boot_lo",-0.03571428571428571,all70pre_49post
+"matchOpt[max_id_short,cal=0.02] | boot_hi",0.25,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | n_pairs",34,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | acc_pre",0.6764705882352942,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | acc_post",0.5588235294117647,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | acc_diff",0.11764705882352941,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | pre_only_correct",5,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | post_only_correct",1,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | mcnemar_exact_P",0.21875,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | boot_lo",0.0,all70pre_49post
+"matchOpt[max_id_short,cal=0.05] | boot_hi",0.2647058823529412,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | n_pairs",48,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | acc_pre",0.7083333333333334,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | acc_post",0.5416666666666666,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | acc_diff",0.16666666666666666,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | pre_only_correct",9,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | post_only_correct",1,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | mcnemar_exact_P",0.021484375,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | boot_lo",0.0625,all70pre_49post
+"matchOpt[max_id_short,cal=0.1] | boot_hi",0.2916666666666667,all70pre_49post
+acc_pre,50/69,excl_7MSV
+acc_post,26/49,excl_7MSV
+fisher_P_all,0.03392561895359961,excl_7MSV
+nonparallel_pre,11/30,excl_7MSV
+nonparallel_post,2/25,excl_7MSV
+fisher_P_nonparallel,0.02345784410876746,excl_7MSV
+median_max_id_query_pre,0.9523809523809523,excl_7MSV
+median_max_id_query_post,0.782608695652174,excl_7MSV
+median_max_id_short_pre,1.0,excl_7MSV
+median_max_id_short_post,0.9166666666666666,excl_7MSV
+n_post_id_query>=0.90,3,excl_7MSV
+n_pre_id_query>=0.90,43,excl_7MSV
+acc_pre_idq<0.90,20/26,excl_7MSV
+acc_post_idq<0.90,24/46,excl_7MSV
+fisher_P_idq<0.90,0.0468266808170576,excl_7MSV
+all: correct~post | OR_post,0.42956521739130404,excl_7MSV
+all: correct~post | lo95,0.1987807836266622,excl_7MSV
+all: correct~post | hi95,0.928290313710626,excl_7MSV
+all: correct~post | p,0.03161622255000556,excl_7MSV
+all: correct~post | n,118,excl_7MSV
+all: correct~post+max_id_query | OR_post,0.4628526202755166,excl_7MSV
+all: correct~post+max_id_query | lo95,0.1844376092118528,excl_7MSV
+all: correct~post+max_id_query | hi95,1.161544811881806,excl_7MSV
+all: correct~post+max_id_query | p,0.10080380744519182,excl_7MSV
+all: correct~post+max_id_query | n,118,excl_7MSV
+all: correct~post+max_id_short | OR_post,0.46348826372863006,excl_7MSV
+all: correct~post+max_id_short | lo95,0.20043153195819696,excl_7MSV
+all: correct~post+max_id_short | hi95,1.0717942856365752,excl_7MSV
+all: correct~post+max_id_short | p,0.07219906475147606,excl_7MSV
+all: correct~post+max_id_short | n,118,excl_7MSV
+nonparallel: correct~post | OR_post,0.150197628458498,excl_7MSV
+nonparallel: correct~post | lo95,0.02958904944640442,excl_7MSV
+nonparallel: correct~post | hi95,0.7624215044629745,excl_7MSV
+nonparallel: correct~post | p,0.02218268118961586,excl_7MSV
+nonparallel: correct~post | n,55,excl_7MSV
+nonparallel: correct~post+max_id_query | OR_post,0.13045628192030131,excl_7MSV
+nonparallel: correct~post+max_id_query | lo95,0.019109596825443918,excl_7MSV
+nonparallel: correct~post+max_id_query | hi95,0.8905913425556421,excl_7MSV
+nonparallel: correct~post+max_id_query | p,0.03769156992997042,excl_7MSV
+nonparallel: correct~post+max_id_query | n,55,excl_7MSV
+nonparallel: correct~post+max_id_short | OR_post,0.15958076684109693,excl_7MSV
+nonparallel: correct~post+max_id_short | lo95,0.03004795853693372,excl_7MSV
+nonparallel: correct~post+max_id_short | hi95,0.8475125228321498,excl_7MSV
+nonparallel: correct~post+max_id_short | p,0.031226897529737088,excl_7MSV
+nonparallel: correct~post+max_id_short | n,55,excl_7MSV
+spearman_max_id_query_vs_correct_pre_nonparallel,-0.20845871166380492,excl_7MSV
+spearman_P_max_id_query_pre_nonparallel,0.26896073154714933,excl_7MSV
+spearman_max_id_query_vs_correct_all,0.08849130176212172,excl_7MSV
+spearman_max_id_short_vs_correct_pre_nonparallel,-0.11548540362681639,excl_7MSV
+spearman_P_max_id_short_pre_nonparallel,0.5433858795191627,excl_7MSV
+spearman_max_id_short_vs_correct_all,0.1322158641213237,excl_7MSV
+"match[max_id_query,cal=0.02] | n_pairs",20,excl_7MSV
+"match[max_id_query,cal=0.02] | acc_pre",0.8,excl_7MSV
+"match[max_id_query,cal=0.02] | acc_post",0.65,excl_7MSV
+"match[max_id_query,cal=0.02] | acc_diff",0.15,excl_7MSV
+"match[max_id_query,cal=0.02] | pre_only_correct",4,excl_7MSV
+"match[max_id_query,cal=0.02] | post_only_correct",1,excl_7MSV
+"match[max_id_query,cal=0.02] | mcnemar_exact_P",0.375,excl_7MSV
+"match[max_id_query,cal=0.02] | boot_lo",-0.05,excl_7MSV
+"match[max_id_query,cal=0.02] | boot_hi",0.35,excl_7MSV
+"match[max_id_query,cal=0.05] | n_pairs",27,excl_7MSV
+"match[max_id_query,cal=0.05] | acc_pre",0.8148148148148148,excl_7MSV
+"match[max_id_query,cal=0.05] | acc_post",0.6666666666666666,excl_7MSV
+"match[max_id_query,cal=0.05] | acc_diff",0.14814814814814814,excl_7MSV
+"match[max_id_query,cal=0.05] | pre_only_correct",5,excl_7MSV
+"match[max_id_query,cal=0.05] | post_only_correct",1,excl_7MSV
+"match[max_id_query,cal=0.05] | mcnemar_exact_P",0.21875,excl_7MSV
+"match[max_id_query,cal=0.05] | boot_lo",0.0,excl_7MSV
+"match[max_id_query,cal=0.05] | boot_hi",0.3333333333333333,excl_7MSV
+"match[max_id_query,cal=0.1] | n_pairs",31,excl_7MSV
+"match[max_id_query,cal=0.1] | acc_pre",0.7419354838709677,excl_7MSV
+"match[max_id_query,cal=0.1] | acc_post",0.6129032258064516,excl_7MSV
+"match[max_id_query,cal=0.1] | acc_diff",0.12903225806451613,excl_7MSV
+"match[max_id_query,cal=0.1] | pre_only_correct",6,excl_7MSV
+"match[max_id_query,cal=0.1] | post_only_correct",2,excl_7MSV
+"match[max_id_query,cal=0.1] | mcnemar_exact_P",0.2890625,excl_7MSV
+"match[max_id_query,cal=0.1] | boot_lo",-0.03225806451612903,excl_7MSV
+"match[max_id_query,cal=0.1] | boot_hi",0.2903225806451613,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | n_pairs",21,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | acc_pre",0.8095238095238095,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | acc_post",0.6666666666666666,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | acc_diff",0.14285714285714285,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | pre_only_correct",4,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | post_only_correct",1,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | mcnemar_exact_P",0.375,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | boot_lo",-0.047619047619047616,excl_7MSV
+"matchOpt[max_id_query,cal=0.02] | boot_hi",0.3333333333333333,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | n_pairs",29,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | acc_pre",0.7586206896551724,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | acc_post",0.6551724137931034,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | acc_diff",0.10344827586206896,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | pre_only_correct",4,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | post_only_correct",1,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | mcnemar_exact_P",0.375,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | boot_lo",-0.034482758620689655,excl_7MSV
+"matchOpt[max_id_query,cal=0.05] | boot_hi",0.2413793103448276,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | n_pairs",38,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | acc_pre",0.7631578947368421,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | acc_post",0.6052631578947368,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | acc_diff",0.15789473684210525,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | pre_only_correct",7,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | post_only_correct",1,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | mcnemar_exact_P",0.0703125,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | boot_lo",0.02631578947368421,excl_7MSV
+"matchOpt[max_id_query,cal=0.1] | boot_hi",0.2894736842105263,excl_7MSV
+"match[max_id_short,cal=0.02] | n_pairs",28,excl_7MSV
+"match[max_id_short,cal=0.02] | acc_pre",0.6785714285714286,excl_7MSV
+"match[max_id_short,cal=0.02] | acc_post",0.5714285714285714,excl_7MSV
+"match[max_id_short,cal=0.02] | acc_diff",0.10714285714285714,excl_7MSV
+"match[max_id_short,cal=0.02] | pre_only_correct",4,excl_7MSV
+"match[max_id_short,cal=0.02] | post_only_correct",1,excl_7MSV
+"match[max_id_short,cal=0.02] | mcnemar_exact_P",0.375,excl_7MSV
+"match[max_id_short,cal=0.02] | boot_lo",-0.03571428571428571,excl_7MSV
+"match[max_id_short,cal=0.02] | boot_hi",0.25089285714284415,excl_7MSV
+"match[max_id_short,cal=0.05] | n_pairs",33,excl_7MSV
+"match[max_id_short,cal=0.05] | acc_pre",0.6666666666666666,excl_7MSV
+"match[max_id_short,cal=0.05] | acc_post",0.5757575757575758,excl_7MSV
+"match[max_id_short,cal=0.05] | acc_diff",0.09090909090909091,excl_7MSV
+"match[max_id_short,cal=0.05] | pre_only_correct",4,excl_7MSV
+"match[max_id_short,cal=0.05] | post_only_correct",1,excl_7MSV
+"match[max_id_short,cal=0.05] | mcnemar_exact_P",0.375,excl_7MSV
+"match[max_id_short,cal=0.05] | boot_lo",-0.030303030303030304,excl_7MSV
+"match[max_id_short,cal=0.05] | boot_hi",0.21212121212121213,excl_7MSV
+"match[max_id_short,cal=0.1] | n_pairs",42,excl_7MSV
+"match[max_id_short,cal=0.1] | acc_pre",0.6904761904761905,excl_7MSV
+"match[max_id_short,cal=0.1] | acc_post",0.5238095238095238,excl_7MSV
+"match[max_id_short,cal=0.1] | acc_diff",0.16666666666666666,excl_7MSV
+"match[max_id_short,cal=0.1] | pre_only_correct",8,excl_7MSV
+"match[max_id_short,cal=0.1] | post_only_correct",1,excl_7MSV
+"match[max_id_short,cal=0.1] | mcnemar_exact_P",0.0390625,excl_7MSV
+"match[max_id_short,cal=0.1] | boot_lo",0.047619047619047616,excl_7MSV
+"match[max_id_short,cal=0.1] | boot_hi",0.30952380952380953,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | n_pairs",28,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | acc_pre",0.6785714285714286,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | acc_post",0.5714285714285714,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | acc_diff",0.10714285714285714,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | pre_only_correct",4,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | post_only_correct",1,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | mcnemar_exact_P",0.375,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | boot_lo",-0.03571428571428571,excl_7MSV
+"matchOpt[max_id_short,cal=0.02] | boot_hi",0.25,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | n_pairs",34,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | acc_pre",0.6764705882352942,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | acc_post",0.5588235294117647,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | acc_diff",0.11764705882352941,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | pre_only_correct",5,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | post_only_correct",1,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | mcnemar_exact_P",0.21875,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | boot_lo",0.0,excl_7MSV
+"matchOpt[max_id_short,cal=0.05] | boot_hi",0.2647058823529412,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | n_pairs",48,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | acc_pre",0.7083333333333334,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | acc_post",0.5416666666666666,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | acc_diff",0.16666666666666666,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | pre_only_correct",9,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | post_only_correct",1,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | mcnemar_exact_P",0.021484375,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | boot_lo",0.041666666666666664,excl_7MSV
+"matchOpt[max_id_short,cal=0.1] | boot_hi",0.2916666666666667,excl_7MSV

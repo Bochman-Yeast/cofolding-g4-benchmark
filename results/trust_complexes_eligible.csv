@@ -1,0 +1,12 @@
+base_wt,entry_id,reference,reference_finished,n_mutants_total,n_mutants_finished,eligible
+T_E02_WT,E02,T_E02_WT,True,4,4,True
+T_E03_WT,E03,T_E03_WT,True,5,5,True
+T_E04_WT,E04,T_E04_WT,True,3,3,True
+T_E05_WT,E05,T_E05_WT,True,1,1,True
+T_E06_WT,E06,T_E06_WT,True,8,8,True
+T_E07Bt_WT,E07Bt,T_E07Bt_WT,True,9,9,True
+T_E07Hs_WT,E07Hs,T_E07Hs_WT,True,7,7,True
+T_E08_WT,E08,T_E08_WT,True,7,7,True
+T_E09_WT,E09,T_E09_WT,True,4,4,True
+T_RECQL4_WT,RECQL4,T_RECQL4_WT,True,17,17,True
+T_SG4_WT,E01,T_SG4_WT,True,6,6,True

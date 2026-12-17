@@ -1,0 +1,7 @@
+entry_id,item,reason
+E01,"all 5 SG4 rows (R105A,R107A,R56A,R101A,H109A)",SG4 full sequence shown only as an image in Galli 2022 Fig 1C (PMC text lacks it); Addgene 196071 not reachable/allowlisted; sequence could not be verified so not built
+E04,E435Y/E436Y/K437Y + K752A/D753A/T754A/K755A + del 111-159,"The 5VHE crystal construct (SEQRES, used as T_E04_WT) already carries Y435-Y437 and A752-A755 and a deletion/linker replacing auth 109-160 (auth 108->161 = SEQRES 54->75); the PDB residues are Y/A, so these distal-control substitutions are not applicable as mutations of the construct; the construct itself is the distal-control background. Reverting to bovine WT would need the native bovine DHX36 sequence (not used)."
+E09,PRC2 6-subunit complex (only EZH2 chain + RNA built),"Panel scope; 12-chain ~7,000-residue complex too heavy; EZH2 alone with RNA G4 (type rna) used; interface context from other subunits lost"
+E09,EZH2 deletion 353-362 as a standalone row,Panel lists it jointly with charge reversal; built charge-reversal and del353-362+del494-502 only
+all PDB entries,"native cofactors/ions (ADP/AlF4/Mg, Zn, Fe-S SF4, Fab chaperones in 9CB5)",Task spec: protein + G4 + K+ only; Zn/Fe-S/nucleotide omitted. Fab chains in 9CB5 omitted. RECQL4: 1 Zn included
+RECQL4,Siitonen 2009 missense alleles,"Full text/tables not retrievable (PMC returned abstract only); extra alleles taken from ClinVar (conflicting-classification, disease-annotated) instead - not literature-verified"
