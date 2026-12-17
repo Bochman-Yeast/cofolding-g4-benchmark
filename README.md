@@ -99,7 +99,7 @@ python code/rewritten/memorization_control.py
 
 If you use this code or data, please cite:
 
-> Gray SJ, Bochman ML. Co-folding models default to parallel G-quadruplexes and respond little to lesions or point mutations. *NAR Genomics and Bioinformatics* (2026). doi: [TO BE ADDED AFTER PUBLICATION]
+> Gray SJ, Bochman ML. Co-folding models default to parallel G-quadruplexes and respond little to lesions or point mutations. *NAR Genomics and Bioinformatics* (2026). doi: [TO BE ADDED AFTER PUBLICATION] | Zenodo archive: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341625.svg)](https://doi.org/10.5281/zenodo.25341625)
 
 ---
 
